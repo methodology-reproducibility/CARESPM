@@ -1,0 +1,6 @@
+# Install in the existing CARESPM TensorFlow environment.
+# TensorFlow is deliberately NOT pinned/upgraded here; preserve your trained-method environment.
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.1
+scipy>=1.9

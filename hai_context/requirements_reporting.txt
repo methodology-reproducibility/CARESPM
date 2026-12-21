@@ -1,0 +1,4 @@
+# Reporting, evidence preparation, summaries, and case figures.
+# Use your existing research environment; do not add --upgrade indiscriminately.
+numpy>=1.23
+matplotlib>=3.6

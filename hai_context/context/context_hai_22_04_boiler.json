@@ -1,0 +1,947 @@
+{
+  "schema_version": 1,
+  "release": "22.04",
+  "sources": [
+    {
+      "id": "M_TAGS",
+      "url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "locator": "Manual version 4.0, May 2023; printed pages 12-13 (PDF pages 13-14), HAI data-point descriptions and explicit 22.04/23.05 availability column. Only the 34 tags from the curated boiler subset marked available for HAI 22.04 are included; availability is not inferred from matching names.",
+      "sha256": "0668345c4e80331b918fe17c81f8f363b13bd22886831d286e761bc62b71a556",
+      "revision": "2a814cebc9a66b06c9e5cd545e2d72e65d383737"
+    },
+    {
+      "id": "M_LOOPS",
+      "url": "https://github.com/icsdataset/hai/blob/caabceb2fa325a31f3b8a4025fdb85f01188999c/hai_dataset_technical_details_v3.0.pdf",
+      "locator": "Manual version 3.0; printed pages 7-8 (PDF pages 8-9), normal boiler pressure, level, flow-rate, and temperature control descriptions and Figures 4-7. Cooling-control and event descriptions are not included in this context.",
+      "sha256": "c45bb223967898dc533ae887e9b0454b3a26086a3e048595279e4df27b1a3026",
+      "revision": "caabceb2fa325a31f3b8a4025fdb85f01188999c"
+    }
+  ],
+  "variables": {
+    "P1_FCV01D": {
+      "description": "Commanded position of valve FCV01.",
+      "role": "command",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FCV01Z": {
+      "description": "Measured position of valve FCV01.",
+      "role": "feedback",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FCV02D": {
+      "description": "Commanded position of valve FCV02.",
+      "role": "command",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FCV02Z": {
+      "description": "Measured position of valve FCV02.",
+      "role": "feedback",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FCV03D": {
+      "description": "Commanded position of valve FCV03.",
+      "role": "command",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FCV03Z": {
+      "description": "Measured position of valve FCV03.",
+      "role": "feedback",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_LCV01D": {
+      "description": "Commanded position of valve LCV01.",
+      "role": "command",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_LCV01Z": {
+      "description": "Measured position of valve LCV01.",
+      "role": "feedback",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PCV01D": {
+      "description": "Commanded position of valve PCV01.",
+      "role": "command",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PCV01Z": {
+      "description": "Measured position of valve PCV01.",
+      "role": "feedback",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PCV02D": {
+      "description": "Commanded position of valve PCV02.",
+      "role": "command",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PCV02Z": {
+      "description": "Measured position of valve PCV02.",
+      "role": "feedback",
+      "unit": "%",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FT01": {
+      "description": "Flow-related measurement for the return-water tank inlet; the documented raw unit is pressure head.",
+      "role": "measurement",
+      "unit": "mmH2O",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FT01Z": {
+      "description": "Converted volumetric flow for the return-water tank inlet.",
+      "role": "measurement",
+      "unit": "L/h",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FT02": {
+      "description": "Flow-related measurement for the heating-water circuit; the documented raw unit is pressure head.",
+      "role": "measurement",
+      "unit": "mmH2O",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FT02Z": {
+      "description": "Converted volumetric flow for the heating-water circuit.",
+      "role": "measurement",
+      "unit": "L/h",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FT03": {
+      "description": "Flow-related measurement for the return-water tank outlet; the documented raw unit is pressure head.",
+      "role": "measurement",
+      "unit": "mmH2O",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_FT03Z": {
+      "description": "Converted volumetric flow for the return-water tank outlet.",
+      "role": "measurement",
+      "unit": "L/h",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_LIT01": {
+      "description": "Water level in the return-water tank.",
+      "role": "measurement",
+      "unit": "mm",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PIT01": {
+      "description": "Pressure at the heat-exchanger outlet.",
+      "role": "measurement",
+      "unit": "bar",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PIT01_HH": {
+      "description": "Tag documented as the highest outlet pressure of the heat exchanger; this context does not assign it an event severity.",
+      "role": "measurement",
+      "unit": "bar",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PIT02": {
+      "description": "Supply pressure of the heating-water pump.",
+      "role": "measurement",
+      "unit": "bar",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PP01AD": {
+      "description": "Start command for the main-water pump A.",
+      "role": "command",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PP01AR": {
+      "description": "Running-state indication for the main-water pump A.",
+      "role": "status",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PP01BD": {
+      "description": "Start command for the main-water pump B.",
+      "role": "command",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PP01BR": {
+      "description": "Running-state indication for the main-water pump B.",
+      "role": "status",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PP02D": {
+      "description": "Start command for the heating-water pump.",
+      "role": "command",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_PP02R": {
+      "description": "Running-state indication for the heating-water pump.",
+      "role": "status",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_SOL01D": {
+      "description": "Opening command for the main-water tank supply valve.",
+      "role": "command",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_SOL03D": {
+      "description": "Opening command for the main-water tank drain valve.",
+      "role": "command",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_STSP": {
+      "description": "Start/stop command for the boiler distributed control system.",
+      "role": "command",
+      "unit": "Boolean",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_TIT01": {
+      "description": "Temperature at the heat-exchanger outlet.",
+      "role": "measurement",
+      "unit": "degC",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_TIT02": {
+      "description": "Temperature of the heating-water tank.",
+      "role": "measurement",
+      "unit": "degC",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    },
+    "P1_TIT03": {
+      "description": "Temperature of the main-water tank; no graph-node alias is assumed for this tag.",
+      "role": "measurement",
+      "unit": "degC",
+      "subsystem": "boiler",
+      "graph_node": null,
+      "source_ids": [
+        "M_TAGS"
+      ]
+    }
+  },
+  "facts": [
+    {
+      "id": "K_ROLE_P1_FCV01D",
+      "text": "P1_FCV01D: Commanded position of valve FCV01. Native engineering unit: %.",
+      "tags": [
+        "P1_FCV01D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FCV01Z",
+      "text": "P1_FCV01Z: Measured position of valve FCV01. Native engineering unit: %.",
+      "tags": [
+        "P1_FCV01Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FCV02D",
+      "text": "P1_FCV02D: Commanded position of valve FCV02. Native engineering unit: %.",
+      "tags": [
+        "P1_FCV02D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FCV02Z",
+      "text": "P1_FCV02Z: Measured position of valve FCV02. Native engineering unit: %.",
+      "tags": [
+        "P1_FCV02Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FCV03D",
+      "text": "P1_FCV03D: Commanded position of valve FCV03. Native engineering unit: %.",
+      "tags": [
+        "P1_FCV03D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FCV03Z",
+      "text": "P1_FCV03Z: Measured position of valve FCV03. Native engineering unit: %.",
+      "tags": [
+        "P1_FCV03Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_LCV01D",
+      "text": "P1_LCV01D: Commanded position of valve LCV01. Native engineering unit: %.",
+      "tags": [
+        "P1_LCV01D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_LCV01Z",
+      "text": "P1_LCV01Z: Measured position of valve LCV01. Native engineering unit: %.",
+      "tags": [
+        "P1_LCV01Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PCV01D",
+      "text": "P1_PCV01D: Commanded position of valve PCV01. Native engineering unit: %.",
+      "tags": [
+        "P1_PCV01D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PCV01Z",
+      "text": "P1_PCV01Z: Measured position of valve PCV01. Native engineering unit: %.",
+      "tags": [
+        "P1_PCV01Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PCV02D",
+      "text": "P1_PCV02D: Commanded position of valve PCV02. Native engineering unit: %.",
+      "tags": [
+        "P1_PCV02D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PCV02Z",
+      "text": "P1_PCV02Z: Measured position of valve PCV02. Native engineering unit: %.",
+      "tags": [
+        "P1_PCV02Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FT01",
+      "text": "P1_FT01: Flow-related measurement for the return-water tank inlet; the documented raw unit is pressure head. Native engineering unit: mmH2O.",
+      "tags": [
+        "P1_FT01"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FT01Z",
+      "text": "P1_FT01Z: Converted volumetric flow for the return-water tank inlet. Native engineering unit: L/h.",
+      "tags": [
+        "P1_FT01Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FT02",
+      "text": "P1_FT02: Flow-related measurement for the heating-water circuit; the documented raw unit is pressure head. Native engineering unit: mmH2O.",
+      "tags": [
+        "P1_FT02"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FT02Z",
+      "text": "P1_FT02Z: Converted volumetric flow for the heating-water circuit. Native engineering unit: L/h.",
+      "tags": [
+        "P1_FT02Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FT03",
+      "text": "P1_FT03: Flow-related measurement for the return-water tank outlet; the documented raw unit is pressure head. Native engineering unit: mmH2O.",
+      "tags": [
+        "P1_FT03"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_FT03Z",
+      "text": "P1_FT03Z: Converted volumetric flow for the return-water tank outlet. Native engineering unit: L/h.",
+      "tags": [
+        "P1_FT03Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_LIT01",
+      "text": "P1_LIT01: Water level in the return-water tank. Native engineering unit: mm.",
+      "tags": [
+        "P1_LIT01"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PIT01",
+      "text": "P1_PIT01: Pressure at the heat-exchanger outlet. Native engineering unit: bar.",
+      "tags": [
+        "P1_PIT01"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PIT01_HH",
+      "text": "P1_PIT01_HH: Tag documented as the highest outlet pressure of the heat exchanger; this context does not assign it an event severity. Native engineering unit: bar.",
+      "tags": [
+        "P1_PIT01_HH"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PIT02",
+      "text": "P1_PIT02: Supply pressure of the heating-water pump. Native engineering unit: bar.",
+      "tags": [
+        "P1_PIT02"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PP01AD",
+      "text": "P1_PP01AD: Start command for the main-water pump A. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_PP01AD"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PP01AR",
+      "text": "P1_PP01AR: Running-state indication for the main-water pump A. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_PP01AR"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PP01BD",
+      "text": "P1_PP01BD: Start command for the main-water pump B. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_PP01BD"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PP01BR",
+      "text": "P1_PP01BR: Running-state indication for the main-water pump B. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_PP01BR"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PP02D",
+      "text": "P1_PP02D: Start command for the heating-water pump. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_PP02D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_PP02R",
+      "text": "P1_PP02R: Running-state indication for the heating-water pump. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_PP02R"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_SOL01D",
+      "text": "P1_SOL01D: Opening command for the main-water tank supply valve. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_SOL01D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_SOL03D",
+      "text": "P1_SOL03D: Opening command for the main-water tank drain valve. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_SOL03D"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_STSP",
+      "text": "P1_STSP: Start/stop command for the boiler distributed control system. Native engineering unit: Boolean.",
+      "tags": [
+        "P1_STSP"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_TIT01",
+      "text": "P1_TIT01: Temperature at the heat-exchanger outlet. Native engineering unit: degC.",
+      "tags": [
+        "P1_TIT01"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_TIT02",
+      "text": "P1_TIT02: Temperature of the heating-water tank. Native engineering unit: degC.",
+      "tags": [
+        "P1_TIT02"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_ROLE_P1_TIT03",
+      "text": "P1_TIT03: Temperature of the main-water tank; no graph-node alias is assumed for this tag. Native engineering unit: degC.",
+      "tags": [
+        "P1_TIT03"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "role"
+    },
+    {
+      "id": "K_PAIR_FCV01",
+      "text": "P1_FCV01D is a position command and P1_FCV01Z is position feedback for the same valve (FCV01). Their numerical disagreement, if supplied, must be evaluated from measurements rather than inferred from this dictionary.",
+      "tags": [
+        "P1_FCV01D",
+        "P1_FCV01Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_PAIR_FCV02",
+      "text": "P1_FCV02D is a position command and P1_FCV02Z is position feedback for the same valve (FCV02). Their numerical disagreement, if supplied, must be evaluated from measurements rather than inferred from this dictionary.",
+      "tags": [
+        "P1_FCV02D",
+        "P1_FCV02Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_PAIR_FCV03",
+      "text": "P1_FCV03D is a position command and P1_FCV03Z is position feedback for the same valve (FCV03). Their numerical disagreement, if supplied, must be evaluated from measurements rather than inferred from this dictionary.",
+      "tags": [
+        "P1_FCV03D",
+        "P1_FCV03Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_PAIR_LCV01",
+      "text": "P1_LCV01D is a position command and P1_LCV01Z is position feedback for the same valve (LCV01). Their numerical disagreement, if supplied, must be evaluated from measurements rather than inferred from this dictionary.",
+      "tags": [
+        "P1_LCV01D",
+        "P1_LCV01Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_PAIR_PCV01",
+      "text": "P1_PCV01D is a position command and P1_PCV01Z is position feedback for the same valve (PCV01). Their numerical disagreement, if supplied, must be evaluated from measurements rather than inferred from this dictionary.",
+      "tags": [
+        "P1_PCV01D",
+        "P1_PCV01Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_PAIR_PCV02",
+      "text": "P1_PCV02D is a position command and P1_PCV02Z is position feedback for the same valve (PCV02). Their numerical disagreement, if supplied, must be evaluated from measurements rather than inferred from this dictionary.",
+      "tags": [
+        "P1_PCV02D",
+        "P1_PCV02Z"
+      ],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_PC_P1_PCV01D",
+      "text": "Boiler pressure loop P1-PC uses P1_PIT01 as its pressure measurement and P1_PCV01D as one of its valve-position commands. The relationship describes the designed loop, not the initiating cause of a reported event.",
+      "tags": [
+        "P1_PIT01",
+        "P1_PCV01D"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_PC_P1_PCV02D",
+      "text": "Boiler pressure loop P1-PC uses P1_PIT01 as its pressure measurement and P1_PCV02D as one of its valve-position commands. The relationship describes the designed loop, not the initiating cause of a reported event.",
+      "tags": [
+        "P1_PIT01",
+        "P1_PCV02D"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_PC_TWO_COMMANDS",
+      "text": "P1_PCV01D and P1_PCV02D are the two valve-position commands named in the same boiler pressure-control loop (P1-PC).",
+      "tags": [
+        "P1_PCV01D",
+        "P1_PCV02D"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_LC",
+      "text": "The boiler level-control loop (P1-LC) regulates return-water tank level measured by P1_LIT01 using valve command P1_LCV01D.",
+      "tags": [
+        "P1_LIT01",
+        "P1_LCV01D"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_LC_FF",
+      "text": "The documented level-control loop uses information from flow-control command P1_FCV03D for feedforward compensation while issuing P1_LCV01D.",
+      "tags": [
+        "P1_LCV01D",
+        "P1_FCV03D"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_FC",
+      "text": "The boiler flow-control loop (P1-FC) uses P1_FT03 to measure the return-water outflow and P1_FCV03D to command its flow valve.",
+      "tags": [
+        "P1_FT03",
+        "P1_FCV03D"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_TC_P1_FCV01D",
+      "text": "The boiler temperature-control loop (P1-TC) uses P1_TIT01 as a temperature measurement and P1_FCV01D as one of its valve commands.",
+      "tags": [
+        "P1_TIT01",
+        "P1_FCV01D"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_TC_P1_FCV02D",
+      "text": "The boiler temperature-control loop (P1-TC) uses P1_TIT01 as a temperature measurement and P1_FCV02D as one of its valve commands.",
+      "tags": [
+        "P1_TIT01",
+        "P1_FCV02D"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_TC_FLOW",
+      "text": "The documented temperature-control arrangement includes P1_FT02 as flow information in its inner flow-control loop and P1_TIT01 as temperature information.",
+      "tags": [
+        "P1_FT02",
+        "P1_TIT01"
+      ],
+      "source_ids": [
+        "M_LOOPS"
+      ],
+      "kind": "relation"
+    },
+    {
+      "id": "K_LIMIT_SCOPE",
+      "text": "This context covers selected boiler measurements and control signals in HAI 22.04, using documented tag meanings and normal control-loop relationships. It supplies no verified physical-graph adjacency, detailed internal control-signal routes, or turbine or water-treatment topology. An unmapped column must remain unidentified.",
+      "tags": [],
+      "source_ids": [
+        "M_TAGS",
+        "M_LOOPS"
+      ],
+      "kind": "limitation"
+    },
+    {
+      "id": "K_LIMIT_CAUSAL",
+      "text": "The context supplies normal tag roles and designed control-loop relationships only. Shared-loop membership and command-feedback pairing do not identify which component initiated an observed departure.",
+      "tags": [],
+      "source_ids": [
+        "M_LOOPS",
+        "M_TAGS"
+      ],
+      "kind": "limitation"
+    },
+    {
+      "id": "K_LIMIT_SCALE",
+      "text": "Documented engineering units describe the original data tags. Standardized numerical departures, slopes, and attribution weights are dimensionless or explicitly marked in the evidence; they must not be reported as raw engineering measurements.",
+      "tags": [],
+      "source_ids": [
+        "M_TAGS"
+      ],
+      "kind": "limitation"
+    }
+  ]
+}

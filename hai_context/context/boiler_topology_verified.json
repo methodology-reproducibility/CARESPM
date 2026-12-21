@@ -1,0 +1,4521 @@
+{
+  "revision": "2a814cebc9a66b06c9e5cd545e2d72e65d383737",
+  "release": "23.05",
+  "scope": "boiler",
+  "graphs": [
+    {
+      "file": "phy_boiler.json",
+      "graph_type": "physical_interaction",
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/graph/boiler/phy_boiler.json",
+      "source_sha256": "eca648d73c0444a35294608c2a1067256d7b32547257153226fece2de3febd07",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "TK01"
+        },
+        {
+          "id": "LSL01"
+        },
+        {
+          "id": "LSH01"
+        },
+        {
+          "id": "PP04"
+        },
+        {
+          "id": "TWIT03"
+        },
+        {
+          "id": "TK04"
+        },
+        {
+          "id": "SOL03"
+        },
+        {
+          "id": "PP01A"
+        },
+        {
+          "id": "PP01B"
+        },
+        {
+          "id": "COND01"
+        },
+        {
+          "id": "LSL04"
+        },
+        {
+          "id": "LSH04"
+        },
+        {
+          "id": "TWIT05"
+        },
+        {
+          "id": "SOL01"
+        },
+        {
+          "id": "PCV02"
+        },
+        {
+          "id": "HEX01T"
+        },
+        {
+          "id": "TIT01"
+        },
+        {
+          "id": "PCV01"
+        },
+        {
+          "id": "HEX01S"
+        },
+        {
+          "id": "PIT01"
+        },
+        {
+          "id": "FT01"
+        },
+        {
+          "id": "LCV01"
+        },
+        {
+          "id": "TK03"
+        },
+        {
+          "id": "LIT01"
+        },
+        {
+          "id": "LSH03"
+        },
+        {
+          "id": "TWIT04"
+        },
+        {
+          "id": "FCV03"
+        },
+        {
+          "id": "FT03"
+        },
+        {
+          "id": "HT01"
+        },
+        {
+          "id": "TK02"
+        },
+        {
+          "id": "TIT02"
+        },
+        {
+          "id": "PP02"
+        },
+        {
+          "id": "SOL04"
+        },
+        {
+          "id": "LSL02"
+        },
+        {
+          "id": "LSH02"
+        },
+        {
+          "id": "PWIT03"
+        },
+        {
+          "id": "FCV02"
+        },
+        {
+          "id": "FCV01"
+        },
+        {
+          "id": "PIT02"
+        },
+        {
+          "id": "FT02"
+        },
+        {
+          "id": "SOL02"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "TK01",
+          "destination_node": "LSL01",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK01",
+          "destination_node": "LSH01",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK01",
+          "destination_node": "PP04",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK01",
+          "destination_node": "TWIT03",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK01",
+          "destination_node": "TK04",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK01",
+          "destination_node": "SOL03",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK01",
+          "destination_node": "PP01A",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK01",
+          "destination_node": "PP01B",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP04",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP04",
+          "destination_node": "COND01",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK04",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK04",
+          "destination_node": "LSL04",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK04",
+          "destination_node": "LSH04",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK04",
+          "destination_node": "TWIT05",
+          "signal_label": null
+        },
+        {
+          "source_node": "SOL03",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP01A",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP01A",
+          "destination_node": "PCV02",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP01A",
+          "destination_node": "HEX01T",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP01B",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP01B",
+          "destination_node": "PCV02",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP01B",
+          "destination_node": "HEX01T",
+          "signal_label": null
+        },
+        {
+          "source_node": "COND01",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "COND01",
+          "destination_node": "PP04",
+          "signal_label": null
+        },
+        {
+          "source_node": "SOL01",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "PCV02",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "PCV02",
+          "destination_node": "PP01A",
+          "signal_label": null
+        },
+        {
+          "source_node": "PCV02",
+          "destination_node": "PP01B",
+          "signal_label": null
+        },
+        {
+          "source_node": "HEX01T",
+          "destination_node": "PP01A",
+          "signal_label": null
+        },
+        {
+          "source_node": "HEX01T",
+          "destination_node": "PP01B",
+          "signal_label": null
+        },
+        {
+          "source_node": "HEX01T",
+          "destination_node": "TIT01",
+          "signal_label": null
+        },
+        {
+          "source_node": "HEX01T",
+          "destination_node": "PCV01",
+          "signal_label": null
+        },
+        {
+          "source_node": "HEX01T",
+          "destination_node": "HEX01S",
+          "signal_label": null
+        },
+        {
+          "source_node": "PCV01",
+          "destination_node": "HEX01T",
+          "signal_label": null
+        },
+        {
+          "source_node": "PCV01",
+          "destination_node": "PIT01",
+          "signal_label": null
+        },
+        {
+          "source_node": "PCV01",
+          "destination_node": "FT01",
+          "signal_label": null
+        },
+        {
+          "source_node": "PCV01",
+          "destination_node": "LCV01",
+          "signal_label": null
+        },
+        {
+          "source_node": "HEX01S",
+          "destination_node": "HEX01T",
+          "signal_label": null
+        },
+        {
+          "source_node": "HEX01S",
+          "destination_node": "TK02",
+          "signal_label": null
+        },
+        {
+          "source_node": "HEX01S",
+          "destination_node": "FCV01",
+          "signal_label": null
+        },
+        {
+          "source_node": "LCV01",
+          "destination_node": "PCV01",
+          "signal_label": null
+        },
+        {
+          "source_node": "LCV01",
+          "destination_node": "TK03",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK03",
+          "destination_node": "LCV01",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK03",
+          "destination_node": "LIT01",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK03",
+          "destination_node": "LSH03",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK03",
+          "destination_node": "TWIT04",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK03",
+          "destination_node": "FCV03",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV03",
+          "destination_node": "TK01",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV03",
+          "destination_node": "TK03",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV03",
+          "destination_node": "FT03",
+          "signal_label": null
+        },
+        {
+          "source_node": "HT01",
+          "destination_node": "TK02",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK02",
+          "destination_node": "TIT02",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK02",
+          "destination_node": "PP02",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK02",
+          "destination_node": "SOL04",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK02",
+          "destination_node": "LSL02",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK02",
+          "destination_node": "LSH02",
+          "signal_label": null
+        },
+        {
+          "source_node": "TK02",
+          "destination_node": "PWIT03",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP02",
+          "destination_node": "TK02",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP02",
+          "destination_node": "FCV02",
+          "signal_label": null
+        },
+        {
+          "source_node": "PP02",
+          "destination_node": "FCV01",
+          "signal_label": null
+        },
+        {
+          "source_node": "SOL04",
+          "destination_node": "TK02",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV02",
+          "destination_node": "TK02",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV02",
+          "destination_node": "PP02",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV01",
+          "destination_node": "PP02",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV01",
+          "destination_node": "PIT02",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV01",
+          "destination_node": "FT02",
+          "signal_label": null
+        },
+        {
+          "source_node": "FCV01",
+          "destination_node": "HEX01S",
+          "signal_label": null
+        },
+        {
+          "source_node": "SOL02",
+          "destination_node": "TK02",
+          "signal_label": null
+        }
+      ]
+    },
+    {
+      "file": "dcs_1001h.json",
+      "graph_type": "digital_signal_flow",
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/graph/boiler/dcs_1001h.json",
+      "source_sha256": "3cebccfed59f8f2da4fe90ea8b9055da64ace270133e8a8e281377ac37c7e602",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "1001.1"
+        },
+        {
+          "id": "1001.2"
+        },
+        {
+          "id": "1001.3"
+        },
+        {
+          "id": "1001.4"
+        },
+        {
+          "id": "1001.5"
+        },
+        {
+          "id": "1001.6"
+        },
+        {
+          "id": "1001.7"
+        },
+        {
+          "id": "1001.8"
+        },
+        {
+          "id": "1001.9"
+        },
+        {
+          "id": "1001.10"
+        },
+        {
+          "id": "1001.11"
+        },
+        {
+          "id": "1001.12"
+        },
+        {
+          "id": "1001.13"
+        },
+        {
+          "id": "1001.14"
+        },
+        {
+          "id": "1001.15"
+        },
+        {
+          "id": "1001.16"
+        },
+        {
+          "id": "1001.17"
+        },
+        {
+          "id": "1001.18"
+        },
+        {
+          "id": "1001.19"
+        },
+        {
+          "id": "1001.20"
+        },
+        {
+          "id": "1001.21"
+        },
+        {
+          "id": "1001.22"
+        },
+        {
+          "id": "1001.23"
+        },
+        {
+          "id": "1001.24"
+        },
+        {
+          "id": "HMI"
+        },
+        {
+          "id": "EWS"
+        },
+        {
+          "id": "GATEOPEN"
+        },
+        {
+          "id": "PP01"
+        },
+        {
+          "id": "PCV01"
+        },
+        {
+          "id": "PCV02"
+        },
+        {
+          "id": "PIT01"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "1001.1",
+          "destination_node": "1001.2",
+          "signal_label": "DM-PIT01"
+        },
+        {
+          "source_node": "1001.1",
+          "destination_node": "1001.3",
+          "signal_label": "DM-PIT01"
+        },
+        {
+          "source_node": "1001.1",
+          "destination_node": "1001.16",
+          "signal_label": "DM-PIT01"
+        },
+        {
+          "source_node": "1001.2",
+          "destination_node": "1001.11",
+          "signal_label": "1001.2-OUT"
+        },
+        {
+          "source_node": "1001.3",
+          "destination_node": "1001.4",
+          "signal_label": "TEST-AOUT"
+        },
+        {
+          "source_node": "1001.4",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1001.5",
+          "destination_node": "1001.14",
+          "signal_label": "1001.5-OUT"
+        },
+        {
+          "source_node": "1001.6",
+          "destination_node": "1001.18",
+          "signal_label": "DM-PCV01-Z"
+        },
+        {
+          "source_node": "1001.7",
+          "destination_node": "1001.8",
+          "signal_label": "1001.7-OUT1"
+        },
+        {
+          "source_node": "1001.7",
+          "destination_node": "1001.8",
+          "signal_label": "1001.7-OUT2"
+        },
+        {
+          "source_node": "1001.8",
+          "destination_node": "1001.20",
+          "signal_label": "1001.8-OUT"
+        },
+        {
+          "source_node": "1001.9",
+          "destination_node": "1001.20",
+          "signal_label": "1001.9-OUT"
+        },
+        {
+          "source_node": "1001.10",
+          "destination_node": "1001.11",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "1001.11",
+          "destination_node": "1001.17",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1001.12",
+          "destination_node": "1001.13",
+          "signal_label": "GATEOPEN"
+        },
+        {
+          "source_node": "1001.13",
+          "destination_node": "1001.14",
+          "signal_label": "1001.13-OUT"
+        },
+        {
+          "source_node": "1001.14",
+          "destination_node": "1001.15",
+          "signal_label": "1001.14-OUT"
+        },
+        {
+          "source_node": "1001.15",
+          "destination_node": "1001.16",
+          "signal_label": "1001.15-OUT"
+        },
+        {
+          "source_node": "1001.16",
+          "destination_node": "1001.17",
+          "signal_label": "1001.16-OUT"
+        },
+        {
+          "source_node": "1001.17",
+          "destination_node": "1001.18",
+          "signal_label": "1001.17-OUT"
+        },
+        {
+          "source_node": "1001.17",
+          "destination_node": "1001.20",
+          "signal_label": "1001.17-OUT"
+        },
+        {
+          "source_node": "1001.18",
+          "destination_node": "1001.19",
+          "signal_label": "DM-PCV01-DEV"
+        },
+        {
+          "source_node": "1001.19",
+          "destination_node": "PCV01",
+          "signal_label": "DM-PCV01-DEV"
+        },
+        {
+          "source_node": "1001.19",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1001.20",
+          "destination_node": "1001.21",
+          "signal_label": "1001.20-OUT"
+        },
+        {
+          "source_node": "1001.21",
+          "destination_node": "1001.22",
+          "signal_label": "DM-PCV01-D"
+        },
+        {
+          "source_node": "1001.21",
+          "destination_node": "1001.23",
+          "signal_label": "DM-PCV01-D"
+        },
+        {
+          "source_node": "1001.22",
+          "destination_node": "PCV01",
+          "signal_label": "CO"
+        },
+        {
+          "source_node": "1001.22",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1001.23",
+          "destination_node": "1001.24",
+          "signal_label": "DM-PCV02-D"
+        },
+        {
+          "source_node": "1001.24",
+          "destination_node": "PCV02",
+          "signal_label": "CO"
+        },
+        {
+          "source_node": "1001.24",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1001.5",
+          "signal_label": "SP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1001.7",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1001.14",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1001.16",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1001.21",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1001.23",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "GATEOPEN",
+          "destination_node": "1001.12",
+          "signal_label": "GATEOPEN"
+        },
+        {
+          "source_node": "PP01",
+          "destination_node": "1001.10",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "PCV01",
+          "destination_node": "1001.6",
+          "signal_label": "DM-PCV01-Z"
+        },
+        {
+          "source_node": "PIT01",
+          "destination_node": "1001.1",
+          "signal_label": "DM-PIT01"
+        }
+      ]
+    },
+    {
+      "file": "dcs_1002h.json",
+      "graph_type": "digital_signal_flow",
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/graph/boiler/dcs_1002h.json",
+      "source_sha256": "d3f060df16c97a5dbf18907199d7e75f61cc58587100fe76b9d4f8a6be354fd6",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "1002.1"
+        },
+        {
+          "id": "1002.2"
+        },
+        {
+          "id": "1002.3"
+        },
+        {
+          "id": "1002.4"
+        },
+        {
+          "id": "1002.5"
+        },
+        {
+          "id": "1002.6"
+        },
+        {
+          "id": "1002.7"
+        },
+        {
+          "id": "1002.8"
+        },
+        {
+          "id": "1002.9"
+        },
+        {
+          "id": "1002.10"
+        },
+        {
+          "id": "1002.11"
+        },
+        {
+          "id": "1002.12"
+        },
+        {
+          "id": "1002.13"
+        },
+        {
+          "id": "1002.14"
+        },
+        {
+          "id": "1002.15"
+        },
+        {
+          "id": "1002.16"
+        },
+        {
+          "id": "1002.17"
+        },
+        {
+          "id": "1002.18"
+        },
+        {
+          "id": "1002.19"
+        },
+        {
+          "id": "1002.20"
+        },
+        {
+          "id": "1002.21"
+        },
+        {
+          "id": "1002.22"
+        },
+        {
+          "id": "1002.23"
+        },
+        {
+          "id": "1002.24"
+        },
+        {
+          "id": "1002.25"
+        },
+        {
+          "id": "1002.26"
+        },
+        {
+          "id": "1002.27"
+        },
+        {
+          "id": "1002.28"
+        },
+        {
+          "id": "1002.29"
+        },
+        {
+          "id": "1002.30"
+        },
+        {
+          "id": "1002.31"
+        },
+        {
+          "id": "1002.32"
+        },
+        {
+          "id": "1002.33"
+        },
+        {
+          "id": "1002.34"
+        },
+        {
+          "id": "1002.35"
+        },
+        {
+          "id": "1002.36"
+        },
+        {
+          "id": "1002.37"
+        },
+        {
+          "id": "1002.38"
+        },
+        {
+          "id": "1002.39"
+        },
+        {
+          "id": "1002.40"
+        },
+        {
+          "id": "1002.41"
+        },
+        {
+          "id": "1002.42"
+        },
+        {
+          "id": "1002.43"
+        },
+        {
+          "id": "HMI"
+        },
+        {
+          "id": "EWS"
+        },
+        {
+          "id": "PP01"
+        },
+        {
+          "id": "FT03"
+        },
+        {
+          "id": "LCV01"
+        },
+        {
+          "id": "FCV03"
+        },
+        {
+          "id": "LIT01"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "1002.1",
+          "destination_node": "1002.2",
+          "signal_label": "DM-LIT01"
+        },
+        {
+          "source_node": "1002.1",
+          "destination_node": "1002.21",
+          "signal_label": "DM-LIT01"
+        },
+        {
+          "source_node": "1002.2",
+          "destination_node": "1002.35",
+          "signal_label": "1002.2-OUT"
+        },
+        {
+          "source_node": "1002.3",
+          "destination_node": "1002.4",
+          "signal_label": "DM-FT03"
+        },
+        {
+          "source_node": "1002.3",
+          "destination_node": "1002.6",
+          "signal_label": "DM-FT03"
+        },
+        {
+          "source_node": "1002.4",
+          "destination_node": "1002.5",
+          "signal_label": "DM-FT03Z"
+        },
+        {
+          "source_node": "1002.4",
+          "destination_node": "1002.9",
+          "signal_label": "DM-FT03Z"
+        },
+        {
+          "source_node": "1002.5",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1002.6",
+          "destination_node": "1002.24",
+          "signal_label": "1002.6-OUT"
+        },
+        {
+          "source_node": "1002.7",
+          "destination_node": "1002.21",
+          "signal_label": "1002.7-OUT"
+        },
+        {
+          "source_node": "1002.8",
+          "destination_node": "1002.9",
+          "signal_label": "1002.8-OUT"
+        },
+        {
+          "source_node": "1002.9",
+          "destination_node": "1002.20",
+          "signal_label": "1002.9-OUT"
+        },
+        {
+          "source_node": "1002.9",
+          "destination_node": "1002.25",
+          "signal_label": "1002.9-OUT"
+        },
+        {
+          "source_node": "1002.10",
+          "destination_node": "1002.38",
+          "signal_label": "DM-LCV01-Z"
+        },
+        {
+          "source_node": "1002.11",
+          "destination_node": "1002.12",
+          "signal_label": "1002.11-OUT1"
+        },
+        {
+          "source_node": "1002.11",
+          "destination_node": "1002.12",
+          "signal_label": "1002.11-OUT2"
+        },
+        {
+          "source_node": "1002.12",
+          "destination_node": "1002.13",
+          "signal_label": "1002.12-OUT"
+        },
+        {
+          "source_node": "1002.12",
+          "destination_node": "1002.18",
+          "signal_label": "1002.12-OUT"
+        },
+        {
+          "source_node": "1002.12",
+          "destination_node": "1002.29",
+          "signal_label": "1002.12-OUT"
+        },
+        {
+          "source_node": "1002.13",
+          "destination_node": "1002.17",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1002.14",
+          "destination_node": "1002.30",
+          "signal_label": "1002.14-OUT"
+        },
+        {
+          "source_node": "1002.15",
+          "destination_node": "1002.20",
+          "signal_label": "1002.15-OUT"
+        },
+        {
+          "source_node": "1002.16",
+          "destination_node": "1002.17",
+          "signal_label": "1002.16-OUT1"
+        },
+        {
+          "source_node": "1002.16",
+          "destination_node": "1002.18",
+          "signal_label": "1002.16-OUT2"
+        },
+        {
+          "source_node": "1002.17",
+          "destination_node": "1002.19",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1002.18",
+          "destination_node": "1002.19",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1002.19",
+          "destination_node": "1002.20",
+          "signal_label": "1002.19-OUT"
+        },
+        {
+          "source_node": "1002.20",
+          "destination_node": "1002.21",
+          "signal_label": "1002.20-OUT"
+        },
+        {
+          "source_node": "1002.21",
+          "destination_node": "1002.30",
+          "signal_label": "1002.21-OUT"
+        },
+        {
+          "source_node": "1002.22",
+          "destination_node": "1002.34",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "1002.23",
+          "destination_node": "1002.24",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "1002.24",
+          "destination_node": "1002.25",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1002.25",
+          "destination_node": "1002.26",
+          "signal_label": "DM-FCV03-D"
+        },
+        {
+          "source_node": "1002.26",
+          "destination_node": "FCV03",
+          "signal_label": "CO"
+        },
+        {
+          "source_node": "1002.26",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1002.27",
+          "destination_node": "1002.28",
+          "signal_label": "DI03-MODE-LEVEL"
+        },
+        {
+          "source_node": "1002.28",
+          "destination_node": "1002.29",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1002.29",
+          "destination_node": "1002.30",
+          "signal_label": "1002.29-OUT"
+        },
+        {
+          "source_node": "1002.30",
+          "destination_node": "1002.31",
+          "signal_label": "1002.30-OUT"
+        },
+        {
+          "source_node": "1002.31",
+          "destination_node": "1002.36",
+          "signal_label": "1002.31-OUT"
+        },
+        {
+          "source_node": "1002.32",
+          "destination_node": "1002.33",
+          "signal_label": "DI04-M/A-LCV01"
+        },
+        {
+          "source_node": "1002.33",
+          "destination_node": "1002.34",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1002.34",
+          "destination_node": "1002.35",
+          "signal_label": "1002.34-OUT"
+        },
+        {
+          "source_node": "1002.35",
+          "destination_node": "1002.36",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1002.36",
+          "destination_node": "1002.37",
+          "signal_label": "DM-LCV01-D"
+        },
+        {
+          "source_node": "1002.36",
+          "destination_node": "1002.38",
+          "signal_label": "DM-LCV01-D"
+        },
+        {
+          "source_node": "1002.36",
+          "destination_node": "1002.42",
+          "signal_label": "DM-LCV01-D"
+        },
+        {
+          "source_node": "1002.37",
+          "destination_node": "LCV01",
+          "signal_label": "CO"
+        },
+        {
+          "source_node": "1002.37",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1002.38",
+          "destination_node": "1002.39",
+          "signal_label": "DM-LCV01-MIS"
+        },
+        {
+          "source_node": "1002.38",
+          "destination_node": "1002.40",
+          "signal_label": "DM-LCV01-MIS"
+        },
+        {
+          "source_node": "1002.39",
+          "destination_node": "LCV01",
+          "signal_label": "CO"
+        },
+        {
+          "source_node": "1002.39",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1002.40",
+          "destination_node": "1002.41",
+          "signal_label": "DQ04-LCV01-DEV"
+        },
+        {
+          "source_node": "1002.41",
+          "destination_node": "LCV01",
+          "signal_label": "CO"
+        },
+        {
+          "source_node": "1002.41",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1002.42",
+          "destination_node": "1002.43",
+          "signal_label": "DQ03-LCV01-D"
+        },
+        {
+          "source_node": "1002.43",
+          "destination_node": "HMI",
+          "signal_label": "PV(Alram)"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1002.7",
+          "signal_label": "SP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1002.8",
+          "signal_label": "SP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1002.11",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1002.16",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1002.27",
+          "signal_label": "DI03-MODE-LEVEL"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1002.4",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1002.9",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1002.31",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "PP01",
+          "destination_node": "1002.22",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "PP01",
+          "destination_node": "1002.23",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "FT03",
+          "destination_node": "1002.3",
+          "signal_label": "DM-FT03"
+        },
+        {
+          "source_node": "LCV01",
+          "destination_node": "1002.10",
+          "signal_label": "DM-LCV01-Z"
+        },
+        {
+          "source_node": "LCV01",
+          "destination_node": "1002.32",
+          "signal_label": "DI04-M/A-LCV01"
+        },
+        {
+          "source_node": "LIT01",
+          "destination_node": "1002.1",
+          "signal_label": "DM-LIT01"
+        }
+      ]
+    },
+    {
+      "file": "dcs_1003h.json",
+      "graph_type": "digital_signal_flow",
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/graph/boiler/dcs_1003h.json",
+      "source_sha256": "c23f069441d6acfcd3201b224d56444699fb6f6de295f438dbdcee1f4f2c3939",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "1003.1"
+        },
+        {
+          "id": "1003.2"
+        },
+        {
+          "id": "1003.3"
+        },
+        {
+          "id": "1003.4"
+        },
+        {
+          "id": "1003.5"
+        },
+        {
+          "id": "1003.6"
+        },
+        {
+          "id": "1003.7"
+        },
+        {
+          "id": "1003.8"
+        },
+        {
+          "id": "1003.9"
+        },
+        {
+          "id": "1003.10"
+        },
+        {
+          "id": "1003.11"
+        },
+        {
+          "id": "1003.12"
+        },
+        {
+          "id": "1003.13"
+        },
+        {
+          "id": "1003.14"
+        },
+        {
+          "id": "1003.15"
+        },
+        {
+          "id": "1003.16"
+        },
+        {
+          "id": "1003.17"
+        },
+        {
+          "id": "1003.18"
+        },
+        {
+          "id": "1003.19"
+        },
+        {
+          "id": "1003.20"
+        },
+        {
+          "id": "1003.21"
+        },
+        {
+          "id": "1003.22"
+        },
+        {
+          "id": "1003.23"
+        },
+        {
+          "id": "1003.24"
+        },
+        {
+          "id": "1003.25"
+        },
+        {
+          "id": "1003.26"
+        },
+        {
+          "id": "1003.27"
+        },
+        {
+          "id": "1003.28"
+        },
+        {
+          "id": "1003.29"
+        },
+        {
+          "id": "1003.30"
+        },
+        {
+          "id": "1003.31"
+        },
+        {
+          "id": "1003.32"
+        },
+        {
+          "id": "1003.33"
+        },
+        {
+          "id": "1003.34"
+        },
+        {
+          "id": "HMI"
+        },
+        {
+          "id": "EWS"
+        },
+        {
+          "id": "TIT01"
+        },
+        {
+          "id": "FT01"
+        },
+        {
+          "id": "FT02"
+        },
+        {
+          "id": "PP01"
+        },
+        {
+          "id": "FCV01"
+        },
+        {
+          "id": "FCV02"
+        },
+        {
+          "id": "GATEOPEN"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "1003.1",
+          "destination_node": "1003.2",
+          "signal_label": "DM-TIT01"
+        },
+        {
+          "source_node": "1003.1",
+          "destination_node": "1003.25",
+          "signal_label": "DM-TIT01"
+        },
+        {
+          "source_node": "1003.2",
+          "destination_node": "1003.3",
+          "signal_label": "TEMP"
+        },
+        {
+          "source_node": "1003.3",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1003.4",
+          "destination_node": "1003.5",
+          "signal_label": "DM-FT02"
+        },
+        {
+          "source_node": "1003.5",
+          "destination_node": "1003.26",
+          "signal_label": "1003.5-OUT"
+        },
+        {
+          "source_node": "1003.6",
+          "destination_node": "1003.7",
+          "signal_label": "DM-FT02"
+        },
+        {
+          "source_node": "1003.6",
+          "destination_node": "1003.8",
+          "signal_label": "DM-FT02"
+        },
+        {
+          "source_node": "1003.7",
+          "destination_node": "1003.16",
+          "signal_label": "1003.7-OUT"
+        },
+        {
+          "source_node": "1003.8",
+          "destination_node": "1003.9",
+          "signal_label": "DM-FT02Z"
+        },
+        {
+          "source_node": "1003.8",
+          "destination_node": "1003.11",
+          "signal_label": "DM-FT02Z"
+        },
+        {
+          "source_node": "1003.9",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1003.10",
+          "destination_node": "1003.11",
+          "signal_label": "1003.10-OUT"
+        },
+        {
+          "source_node": "1003.11",
+          "destination_node": "1003.17",
+          "signal_label": "1003.11-OUT"
+        },
+        {
+          "source_node": "1003.12",
+          "destination_node": "1003.13",
+          "signal_label": "1003.12-OUT1"
+        },
+        {
+          "source_node": "1003.12",
+          "destination_node": "1003.13",
+          "signal_label": "1003.12-OUT2"
+        },
+        {
+          "source_node": "1003.13",
+          "destination_node": "1003.30",
+          "signal_label": "1003.13-OUT"
+        },
+        {
+          "source_node": "1003.14",
+          "destination_node": "1003.28",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "1003.15",
+          "destination_node": "1003.16",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "1003.16",
+          "destination_node": "1003.17",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1003.17",
+          "destination_node": "1003.30",
+          "signal_label": "1003.17-OUT"
+        },
+        {
+          "source_node": "1003.18",
+          "destination_node": "1003.24",
+          "signal_label": "1003.18-OUT"
+        },
+        {
+          "source_node": "1003.19",
+          "destination_node": "1003.20",
+          "signal_label": "DM-FT01"
+        },
+        {
+          "source_node": "1003.20",
+          "destination_node": "1003.21",
+          "signal_label": "DM-FT01Z"
+        },
+        {
+          "source_node": "1003.21",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1003.22",
+          "destination_node": "1003.23",
+          "signal_label": "GATEOPEN"
+        },
+        {
+          "source_node": "1003.23",
+          "destination_node": "1003.24",
+          "signal_label": "1003.23-OUT"
+        },
+        {
+          "source_node": "1003.24",
+          "destination_node": "1003.25",
+          "signal_label": "1003.24-OUT"
+        },
+        {
+          "source_node": "1003.24",
+          "destination_node": "1003.27",
+          "signal_label": "1003.24-OUT"
+        },
+        {
+          "source_node": "1003.25",
+          "destination_node": "1003.26",
+          "signal_label": "1003.25-OUT"
+        },
+        {
+          "source_node": "1003.26",
+          "destination_node": "1003.29",
+          "signal_label": "1003.26-OUT"
+        },
+        {
+          "source_node": "1003.27",
+          "destination_node": "1003.28",
+          "signal_label": "1003.27-OUT"
+        },
+        {
+          "source_node": "1003.28",
+          "destination_node": "1003.29",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1003.29",
+          "destination_node": "1003.30",
+          "signal_label": "1003.29-OUT"
+        },
+        {
+          "source_node": "1003.30",
+          "destination_node": "1003.31",
+          "signal_label": "1003.30-OUT"
+        },
+        {
+          "source_node": "1003.31",
+          "destination_node": "1003.32",
+          "signal_label": "DM-FCV01-D"
+        },
+        {
+          "source_node": "1003.31",
+          "destination_node": "1003.33",
+          "signal_label": "DM-FCV01-D"
+        },
+        {
+          "source_node": "1003.32",
+          "destination_node": "FCV01",
+          "signal_label": "CO"
+        },
+        {
+          "source_node": "1003.32",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1003.33",
+          "destination_node": "1003.34",
+          "signal_label": "DM-FCV02-D"
+        },
+        {
+          "source_node": "1003.34",
+          "destination_node": "FCV02",
+          "signal_label": "CO"
+        },
+        {
+          "source_node": "1003.34",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1003.10",
+          "signal_label": "SP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1003.12",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1003.18",
+          "signal_label": "SP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.5",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.8",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.11",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.20",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.24",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.25",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.26",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.31",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1003.33",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "TIT01",
+          "destination_node": "1003.1",
+          "signal_label": "DM-TIT01"
+        },
+        {
+          "source_node": "FT01",
+          "destination_node": "1003.19",
+          "signal_label": "DM-FT01"
+        },
+        {
+          "source_node": "FT02",
+          "destination_node": "1003.4",
+          "signal_label": "DM-FT02"
+        },
+        {
+          "source_node": "FT02",
+          "destination_node": "1003.6",
+          "signal_label": "DM-FT02"
+        },
+        {
+          "source_node": "PP01",
+          "destination_node": "1003.14",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "PP01",
+          "destination_node": "1003.15",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "GATEOPEN",
+          "destination_node": "1003.22",
+          "signal_label": "GATEOPEN"
+        }
+      ]
+    },
+    {
+      "file": "dcs_1004h.json",
+      "graph_type": "digital_signal_flow",
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/graph/boiler/dcs_1004h.json",
+      "source_sha256": "271be9f269d99ae546acd52df4104e0e322b36ac7052a4e66222735ea605114d",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "1004.1"
+        },
+        {
+          "id": "1004.2"
+        },
+        {
+          "id": "1004.3"
+        },
+        {
+          "id": "1004.4"
+        },
+        {
+          "id": "1004.5"
+        },
+        {
+          "id": "1004.6"
+        },
+        {
+          "id": "1004.7"
+        },
+        {
+          "id": "1004.8"
+        },
+        {
+          "id": "1004.9"
+        },
+        {
+          "id": "1004.10"
+        },
+        {
+          "id": "1004.11"
+        },
+        {
+          "id": "1004.12"
+        },
+        {
+          "id": "1004.13"
+        },
+        {
+          "id": "1004.14"
+        },
+        {
+          "id": "1004.15"
+        },
+        {
+          "id": "1004.16"
+        },
+        {
+          "id": "1004.17"
+        },
+        {
+          "id": "1004.18"
+        },
+        {
+          "id": "1004.19"
+        },
+        {
+          "id": "1004.20"
+        },
+        {
+          "id": "1004.21"
+        },
+        {
+          "id": "1004.22"
+        },
+        {
+          "id": "1004.23"
+        },
+        {
+          "id": "1004.24"
+        },
+        {
+          "id": "1004.25"
+        },
+        {
+          "id": "1004.26"
+        },
+        {
+          "id": "1004.27"
+        },
+        {
+          "id": "1004.28"
+        },
+        {
+          "id": "1004.29"
+        },
+        {
+          "id": "1004.30"
+        },
+        {
+          "id": "1004.31"
+        },
+        {
+          "id": "1004.32"
+        },
+        {
+          "id": "1004.33"
+        },
+        {
+          "id": "1004.34"
+        },
+        {
+          "id": "1004.35"
+        },
+        {
+          "id": "1004.36"
+        },
+        {
+          "id": "1004.37"
+        },
+        {
+          "id": "1004.38"
+        },
+        {
+          "id": "1004.39"
+        },
+        {
+          "id": "1004.40"
+        },
+        {
+          "id": "1004.41"
+        },
+        {
+          "id": "1004.42"
+        },
+        {
+          "id": "1004.43"
+        },
+        {
+          "id": "1004.44"
+        },
+        {
+          "id": "1004.45"
+        },
+        {
+          "id": "1004.46"
+        },
+        {
+          "id": "1004.47"
+        },
+        {
+          "id": "1004.48"
+        },
+        {
+          "id": "1004.49"
+        },
+        {
+          "id": "1004.50"
+        },
+        {
+          "id": "1004.51"
+        },
+        {
+          "id": "1004.52"
+        },
+        {
+          "id": "1004.53"
+        },
+        {
+          "id": "1004.54"
+        },
+        {
+          "id": "1004.55"
+        },
+        {
+          "id": "1004.56"
+        },
+        {
+          "id": "1004.57"
+        },
+        {
+          "id": "1004.58"
+        },
+        {
+          "id": "1004.59"
+        },
+        {
+          "id": "1004.60"
+        },
+        {
+          "id": "1004.61"
+        },
+        {
+          "id": "1004.62"
+        },
+        {
+          "id": "1004.63"
+        },
+        {
+          "id": "1004.64"
+        },
+        {
+          "id": "1004.65"
+        },
+        {
+          "id": "1004.66"
+        },
+        {
+          "id": "1004.67"
+        },
+        {
+          "id": "1004.68"
+        },
+        {
+          "id": "1004.69"
+        },
+        {
+          "id": "1004.70"
+        },
+        {
+          "id": "1004.71"
+        },
+        {
+          "id": "1004.72"
+        },
+        {
+          "id": "1004.73"
+        },
+        {
+          "id": "1004.74"
+        },
+        {
+          "id": "1004.75"
+        },
+        {
+          "id": "1004.76"
+        },
+        {
+          "id": "1004.77"
+        },
+        {
+          "id": "1004.78"
+        },
+        {
+          "id": "1004.79"
+        },
+        {
+          "id": "1004.80"
+        },
+        {
+          "id": "1004.81"
+        },
+        {
+          "id": "1004.82"
+        },
+        {
+          "id": "1004.83"
+        },
+        {
+          "id": "TIT02"
+        },
+        {
+          "id": "CONTROL PANEL"
+        },
+        {
+          "id": "LSL01"
+        },
+        {
+          "id": "CIPH-START"
+        },
+        {
+          "id": "CIP-START"
+        },
+        {
+          "id": "CIP-STEP"
+        },
+        {
+          "id": "CIPH-STEP"
+        },
+        {
+          "id": "PP02"
+        },
+        {
+          "id": "PP01"
+        },
+        {
+          "id": "PP01A"
+        },
+        {
+          "id": "PP01B"
+        },
+        {
+          "id": "HT01"
+        },
+        {
+          "id": "HMI"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "1004.1",
+          "destination_node": "1004.2",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "1004.1",
+          "destination_node": "1004.3",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "1004.1",
+          "destination_node": "1004.4",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "1004.1",
+          "destination_node": "1004.5",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "1004.1",
+          "destination_node": "1004.19",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "1004.1",
+          "destination_node": "1004.45",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "1004.1",
+          "destination_node": "1004.49",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "1004.1",
+          "destination_node": "1004.55",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "1004.2",
+          "destination_node": "1004.7",
+          "signal_label": "DM-SW01-ST"
+        },
+        {
+          "source_node": "1004.3",
+          "destination_node": "1004.47",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.4",
+          "destination_node": "1004.10",
+          "signal_label": "DM-SW02-SP"
+        },
+        {
+          "source_node": "1004.5",
+          "destination_node": "1004.8",
+          "signal_label": "DM-SW01-ST"
+        },
+        {
+          "source_node": "1004.6",
+          "destination_node": "1004.7",
+          "signal_label": "DM-SW01-ST"
+        },
+        {
+          "source_node": "1004.6",
+          "destination_node": "1004.8",
+          "signal_label": "DM-SW01-ST"
+        },
+        {
+          "source_node": "1004.6",
+          "destination_node": "1004.47",
+          "signal_label": "DM-SW01-ST"
+        },
+        {
+          "source_node": "1004.7",
+          "destination_node": "1004.68",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.8",
+          "destination_node": "1004.77",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.9",
+          "destination_node": "1004.10",
+          "signal_label": "DM-SW02-SP"
+        },
+        {
+          "source_node": "1004.10",
+          "destination_node": "1004.60",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.10",
+          "destination_node": "1004.61",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.10",
+          "destination_node": "1004.81",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.11",
+          "destination_node": "1004.43",
+          "signal_label": "1004.11-OUT2"
+        },
+        {
+          "source_node": "1004.11",
+          "destination_node": "1004.44",
+          "signal_label": "1004.11-OUT1"
+        },
+        {
+          "source_node": "1004.12",
+          "destination_node": "1004.13",
+          "signal_label": "1004.12-OUT1"
+        },
+        {
+          "source_node": "1004.12",
+          "destination_node": "1004.13",
+          "signal_label": "1004.12-OUT2"
+        },
+        {
+          "source_node": "1004.13",
+          "destination_node": "1004.14",
+          "signal_label": "1004.13-OUT"
+        },
+        {
+          "source_node": "1004.13",
+          "destination_node": "1004.22",
+          "signal_label": "1004.13-OUT"
+        },
+        {
+          "source_node": "1004.14",
+          "destination_node": "1004.16",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.14",
+          "destination_node": "1004.17",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.15",
+          "destination_node": "1004.16",
+          "signal_label": "1004.15-OUT1"
+        },
+        {
+          "source_node": "1004.15",
+          "destination_node": "1004.17",
+          "signal_label": "1004.15-OUT2"
+        },
+        {
+          "source_node": "1004.16",
+          "destination_node": "1004.23",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.17",
+          "destination_node": "1004.57",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.18",
+          "destination_node": "1004.19",
+          "signal_label": "1004.18-OUT1"
+        },
+        {
+          "source_node": "1004.18",
+          "destination_node": "1004.45",
+          "signal_label": "1004.18-OUT1"
+        },
+        {
+          "source_node": "1004.18",
+          "destination_node": "1004.64",
+          "signal_label": "1004.18-OUT1"
+        },
+        {
+          "source_node": "1004.18",
+          "destination_node": "1004.54",
+          "signal_label": "1004.18-OUT2"
+        },
+        {
+          "source_node": "1004.18",
+          "destination_node": "1004.63",
+          "signal_label": "1004.18-OUT2"
+        },
+        {
+          "source_node": "1004.19",
+          "destination_node": "1004.77",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.20",
+          "destination_node": "1004.21",
+          "signal_label": "DM-TIT02"
+        },
+        {
+          "source_node": "1004.20",
+          "destination_node": "1004.24",
+          "signal_label": "DM-TIT02"
+        },
+        {
+          "source_node": "1004.21",
+          "destination_node": "1004.22",
+          "signal_label": "1004.21-OUT"
+        },
+        {
+          "source_node": "1004.22",
+          "destination_node": "1004.23",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.23",
+          "destination_node": "1004.32",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.24",
+          "destination_node": "1004.57",
+          "signal_label": "1004.24-OUT"
+        },
+        {
+          "source_node": "1004.25",
+          "destination_node": "1004.27",
+          "signal_label": "DM-PP01A-R"
+        },
+        {
+          "source_node": "1004.26",
+          "destination_node": "1004.27",
+          "signal_label": "DM-PP01B-R"
+        },
+        {
+          "source_node": "1004.27",
+          "destination_node": "1004.29",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.28",
+          "destination_node": "1004.29",
+          "signal_label": "DM-PP02-R"
+        },
+        {
+          "source_node": "1004.28",
+          "destination_node": "1004.32",
+          "signal_label": "DM-PP02-R"
+        },
+        {
+          "source_node": "1004.29",
+          "destination_node": "1004.30",
+          "signal_label": "1004.29-OUT"
+        },
+        {
+          "source_node": "1004.30",
+          "destination_node": "1004.31",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "1004.31",
+          "destination_node": "PP01",
+          "signal_label": "DM-PP01-R"
+        },
+        {
+          "source_node": "1004.31",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1004.32",
+          "destination_node": "1004.58",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.33",
+          "destination_node": "1004.42",
+          "signal_label": "DM-SW03-EM"
+        },
+        {
+          "source_node": "1004.34",
+          "destination_node": "1004.52",
+          "signal_label": "DM-CIP-START"
+        },
+        {
+          "source_node": "1004.35",
+          "destination_node": "1004.36",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "1004.35",
+          "destination_node": "1004.37",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "1004.35",
+          "destination_node": "1004.37",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "1004.35",
+          "destination_node": "1004.38",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "1004.36",
+          "destination_node": "1004.66",
+          "signal_label": "1004.36-OUT"
+        },
+        {
+          "source_node": "1004.37",
+          "destination_node": "1004.38",
+          "signal_label": "1004.37-OUT"
+        },
+        {
+          "source_node": "1004.38",
+          "destination_node": "1004.39",
+          "signal_label": "1004.38-OUT"
+        },
+        {
+          "source_node": "1004.39",
+          "destination_node": "1004.56",
+          "signal_label": "1004.39-OUT"
+        },
+        {
+          "source_node": "1004.40",
+          "destination_node": "1004.41",
+          "signal_label": "DM-LSL01"
+        },
+        {
+          "source_node": "1004.40",
+          "destination_node": "1004.41",
+          "signal_label": "DM-LSL01"
+        },
+        {
+          "source_node": "1004.41",
+          "destination_node": "1004.42",
+          "signal_label": "1004.41-OUT"
+        },
+        {
+          "source_node": "1004.41",
+          "destination_node": "1004.56",
+          "signal_label": "1004.41-OUT"
+        },
+        {
+          "source_node": "1004.42",
+          "destination_node": "1004.43",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.42",
+          "destination_node": "1004.63",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.43",
+          "destination_node": "1004.44",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.44",
+          "destination_node": "1004.45",
+          "signal_label": "1004.44-OUT"
+        },
+        {
+          "source_node": "1004.44",
+          "destination_node": "1004.46",
+          "signal_label": "1004.44-OUT"
+        },
+        {
+          "source_node": "1004.44",
+          "destination_node": "1004.48",
+          "signal_label": "1004.44-OUT"
+        },
+        {
+          "source_node": "1004.44",
+          "destination_node": "1004.50",
+          "signal_label": "1004.44-OUT"
+        },
+        {
+          "source_node": "1004.44",
+          "destination_node": "1004.60",
+          "signal_label": "1004.44-OUT"
+        },
+        {
+          "source_node": "1004.44",
+          "destination_node": "1004.67",
+          "signal_label": "1004.44-OUT"
+        },
+        {
+          "source_node": "1004.45",
+          "destination_node": "1004.68",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.46",
+          "destination_node": "1004.47",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.47",
+          "destination_node": "1004.72",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.48",
+          "destination_node": "1004.49",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.49",
+          "destination_node": "1004.72",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.50",
+          "destination_node": "1004.61",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.50",
+          "destination_node": "1004.71",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.51",
+          "destination_node": "1004.52",
+          "signal_label": "DM-CIPH-START"
+        },
+        {
+          "source_node": "1004.52",
+          "destination_node": "1004.53",
+          "signal_label": "1004.52-OUT"
+        },
+        {
+          "source_node": "1004.52",
+          "destination_node": "1004.62",
+          "signal_label": "1004.52-OUT"
+        },
+        {
+          "source_node": "1004.53",
+          "destination_node": "1004.54",
+          "signal_label": "1004.53-OUT"
+        },
+        {
+          "source_node": "1004.54",
+          "destination_node": "1004.55",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.55",
+          "destination_node": "1004.56",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.56",
+          "destination_node": "1004.57",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.56",
+          "destination_node": "1004.60",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.56",
+          "destination_node": "1004.61",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.56",
+          "destination_node": "1004.81",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.57",
+          "destination_node": "1004.58",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.58",
+          "destination_node": "1004.59",
+          "signal_label": "DM-HT01-D"
+        },
+        {
+          "source_node": "1004.59",
+          "destination_node": "HT01",
+          "signal_label": "DM-HT01-D"
+        },
+        {
+          "source_node": "1004.59",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1004.60",
+          "destination_node": "1004.73",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.61",
+          "destination_node": "1004.69",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.62",
+          "destination_node": "1004.63",
+          "signal_label": "1004.62-OUT"
+        },
+        {
+          "source_node": "1004.63",
+          "destination_node": "1004.64",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.64",
+          "destination_node": "1004.65",
+          "signal_label": "DM-ST-SP"
+        },
+        {
+          "source_node": "1004.64",
+          "destination_node": "1004.66",
+          "signal_label": "DM-ST-SP"
+        },
+        {
+          "source_node": "1004.65",
+          "destination_node": "HMI",
+          "signal_label": "PV(DM-ST-SP)"
+        },
+        {
+          "source_node": "1004.66",
+          "destination_node": "1004.67",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.66",
+          "destination_node": "1004.71",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.67",
+          "destination_node": "1004.68",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.68",
+          "destination_node": "1004.69",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.69",
+          "destination_node": "1004.70",
+          "signal_label": "DM-PP01A-D"
+        },
+        {
+          "source_node": "1004.70",
+          "destination_node": "PP01A",
+          "signal_label": "DM-PP01A-D"
+        },
+        {
+          "source_node": "1004.70",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1004.71",
+          "destination_node": "1004.72",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.72",
+          "destination_node": "1004.73",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.73",
+          "destination_node": "1004.74",
+          "signal_label": "DM-PP01B-D"
+        },
+        {
+          "source_node": "1004.74",
+          "destination_node": "PP01B",
+          "signal_label": "DM-PP01B-D"
+        },
+        {
+          "source_node": "1004.74",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1004.75",
+          "destination_node": "1004.76",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "1004.75",
+          "destination_node": "1004.78",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "1004.75",
+          "destination_node": "1004.78",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "1004.75",
+          "destination_node": "1004.79",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "1004.76",
+          "destination_node": "1004.77",
+          "signal_label": "1004.76-OUT"
+        },
+        {
+          "source_node": "1004.77",
+          "destination_node": "1004.82",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.78",
+          "destination_node": "1004.79",
+          "signal_label": "1004.78-OUT"
+        },
+        {
+          "source_node": "1004.79",
+          "destination_node": "1004.80",
+          "signal_label": "1004.79-OUT"
+        },
+        {
+          "source_node": "1004.80",
+          "destination_node": "1004.81",
+          "signal_label": "1004.80-OUT"
+        },
+        {
+          "source_node": "1004.81",
+          "destination_node": "1004.82",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1004.82",
+          "destination_node": "1004.83",
+          "signal_label": "DM-PP02-D"
+        },
+        {
+          "source_node": "1004.83",
+          "destination_node": "PP02",
+          "signal_label": "DM-PP02-D"
+        },
+        {
+          "source_node": "1004.83",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "TIT02",
+          "destination_node": "1004.20",
+          "signal_label": "DM-TIT02"
+        },
+        {
+          "source_node": "CONTROL PANEL",
+          "destination_node": "1004.1",
+          "signal_label": "DM-SS01-RM"
+        },
+        {
+          "source_node": "CONTROL PANEL",
+          "destination_node": "1004.6",
+          "signal_label": "DM-SW01-ST"
+        },
+        {
+          "source_node": "CONTROL PANEL",
+          "destination_node": "1004.9",
+          "signal_label": "DM-SW02-SP"
+        },
+        {
+          "source_node": "CONTROL PANEL",
+          "destination_node": "1004.33",
+          "signal_label": "DM-SW03-EM"
+        },
+        {
+          "source_node": "LSL01",
+          "destination_node": "1004.40",
+          "signal_label": "DM-LSL01"
+        },
+        {
+          "source_node": "CIPH-START",
+          "destination_node": "1004.51",
+          "signal_label": "DM-CIPH-START"
+        },
+        {
+          "source_node": "CIP-START",
+          "destination_node": "1004.34",
+          "signal_label": "DM-CIP-START"
+        },
+        {
+          "source_node": "CIP-STEP",
+          "destination_node": "1004.35",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "CIPH-STEP",
+          "destination_node": "1004.75",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "PP02",
+          "destination_node": "1004.28",
+          "signal_label": "DM-PP02-R"
+        },
+        {
+          "source_node": "PP01A",
+          "destination_node": "1004.25",
+          "signal_label": "DM-PP01A-R"
+        },
+        {
+          "source_node": "PP01B",
+          "destination_node": "1004.26",
+          "signal_label": "DM-PP01B-R"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1004.11",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1004.12",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1004.15",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1004.18",
+          "signal_label": "CP"
+        }
+      ]
+    },
+    {
+      "file": "dcs_1010h.json",
+      "graph_type": "digital_signal_flow",
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/graph/boiler/dcs_1010h.json",
+      "source_sha256": "ca7b6548807feda9f30692add784f744644e0f89a7b69c9130800b6615a8c1e9",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "1010.1"
+        },
+        {
+          "id": "1010.2"
+        },
+        {
+          "id": "1010.3"
+        },
+        {
+          "id": "1010.4"
+        },
+        {
+          "id": "1010.5"
+        },
+        {
+          "id": "1010.6"
+        },
+        {
+          "id": "1010.7"
+        },
+        {
+          "id": "1010.8"
+        },
+        {
+          "id": "1010.9"
+        },
+        {
+          "id": "1010.10"
+        },
+        {
+          "id": "1010.11"
+        },
+        {
+          "id": "1010.12"
+        },
+        {
+          "id": "1010.13"
+        },
+        {
+          "id": "1010.14"
+        },
+        {
+          "id": "1010.15"
+        },
+        {
+          "id": "1010.16"
+        },
+        {
+          "id": "1010.17"
+        },
+        {
+          "id": "1010.18"
+        },
+        {
+          "id": "1010.19"
+        },
+        {
+          "id": "1010.20"
+        },
+        {
+          "id": "1010.21"
+        },
+        {
+          "id": "1010.22"
+        },
+        {
+          "id": "1010.23"
+        },
+        {
+          "id": "1010.24"
+        },
+        {
+          "id": "1010.25"
+        },
+        {
+          "id": "1010.26"
+        },
+        {
+          "id": "1010.27"
+        },
+        {
+          "id": "1010.28"
+        },
+        {
+          "id": "1010.29"
+        },
+        {
+          "id": "1010.30"
+        },
+        {
+          "id": "1010.31"
+        },
+        {
+          "id": "1010.32"
+        },
+        {
+          "id": "1010.33"
+        },
+        {
+          "id": "1010.34"
+        },
+        {
+          "id": "1010.35"
+        },
+        {
+          "id": "1010.36"
+        },
+        {
+          "id": "1010.37"
+        },
+        {
+          "id": "1010.38"
+        },
+        {
+          "id": "1010.39"
+        },
+        {
+          "id": "1010.40"
+        },
+        {
+          "id": "1010.41"
+        },
+        {
+          "id": "1010.42"
+        },
+        {
+          "id": "1010.43"
+        },
+        {
+          "id": "1010.44"
+        },
+        {
+          "id": "1010.45"
+        },
+        {
+          "id": "1010.46"
+        },
+        {
+          "id": "1010.47"
+        },
+        {
+          "id": "1010.48"
+        },
+        {
+          "id": "1010.49"
+        },
+        {
+          "id": "1010.50"
+        },
+        {
+          "id": "1010.51"
+        },
+        {
+          "id": "1010.52"
+        },
+        {
+          "id": "1010.53"
+        },
+        {
+          "id": "1010.54"
+        },
+        {
+          "id": "1010.55"
+        },
+        {
+          "id": "1010.56"
+        },
+        {
+          "id": "LSL01"
+        },
+        {
+          "id": "LSH01"
+        },
+        {
+          "id": "CIP-START"
+        },
+        {
+          "id": "SOL01"
+        },
+        {
+          "id": "CIP-STEP1"
+        },
+        {
+          "id": "CIP-STEP11"
+        },
+        {
+          "id": "SOL03"
+        },
+        {
+          "id": "CIP-1ST"
+        },
+        {
+          "id": "CIP-2ND"
+        },
+        {
+          "id": "HMI"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "1010.1",
+          "destination_node": "1010.2",
+          "signal_label": "DM-LSL01"
+        },
+        {
+          "source_node": "1010.1",
+          "destination_node": "1010.2",
+          "signal_label": "DM-LSL01"
+        },
+        {
+          "source_node": "1010.1",
+          "destination_node": "1010.3",
+          "signal_label": "DM-LSL01"
+        },
+        {
+          "source_node": "1010.2",
+          "destination_node": "1010.16",
+          "signal_label": "1010.2-OUT"
+        },
+        {
+          "source_node": "1010.3",
+          "destination_node": "1010.4",
+          "signal_label": "1010.3-OUT"
+        },
+        {
+          "source_node": "1010.4",
+          "destination_node": "1010.36",
+          "signal_label": "1010.4-OUT"
+        },
+        {
+          "source_node": "1010.5",
+          "destination_node": "1010.13",
+          "signal_label": "1010.5-OUT3"
+        },
+        {
+          "source_node": "1010.5",
+          "destination_node": "1010.15",
+          "signal_label": "1010.5-OUT4"
+        },
+        {
+          "source_node": "1010.5",
+          "destination_node": "1010.25",
+          "signal_label": "1010.5-OUT1"
+        },
+        {
+          "source_node": "1010.5",
+          "destination_node": "1010.32",
+          "signal_label": "1010.5-OUT2"
+        },
+        {
+          "source_node": "1010.6",
+          "destination_node": "1010.7",
+          "signal_label": "DM-LSH01"
+        },
+        {
+          "source_node": "1010.6",
+          "destination_node": "1010.9",
+          "signal_label": "DM-LSH01"
+        },
+        {
+          "source_node": "1010.6",
+          "destination_node": "1010.10",
+          "signal_label": "DM-LSH01"
+        },
+        {
+          "source_node": "1010.7",
+          "destination_node": "1010.8",
+          "signal_label": "1010.7-OUT"
+        },
+        {
+          "source_node": "1010.8",
+          "destination_node": "1010.14",
+          "signal_label": "1010.8-OUT"
+        },
+        {
+          "source_node": "1010.9",
+          "destination_node": "1010.20",
+          "signal_label": "1010.9-OUT"
+        },
+        {
+          "source_node": "1010.10",
+          "destination_node": "1010.11",
+          "signal_label": "1010.10-OUT"
+        },
+        {
+          "source_node": "1010.11",
+          "destination_node": "1010.45",
+          "signal_label": "1010.11-OUT"
+        },
+        {
+          "source_node": "1010.12",
+          "destination_node": "1010.14",
+          "signal_label": "1010.12-OUT1"
+        },
+        {
+          "source_node": "1010.12",
+          "destination_node": "1010.18",
+          "signal_label": "1010.12-OUT2"
+        },
+        {
+          "source_node": "1010.13",
+          "destination_node": "1010.14",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.13",
+          "destination_node": "1010.15",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.13",
+          "destination_node": "1010.25",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.14",
+          "destination_node": "1010.19",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.15",
+          "destination_node": "1010.22",
+          "signal_label": "DM-CIP-START"
+        },
+        {
+          "source_node": "1010.15",
+          "destination_node": "1010.23",
+          "signal_label": "DM-CIP-START"
+        },
+        {
+          "source_node": "1010.15",
+          "destination_node": "1010.16",
+          "signal_label": "DM-CIP-START"
+        },
+        {
+          "source_node": "1010.15",
+          "destination_node": "1010.46",
+          "signal_label": "DM-CIP-START"
+        },
+        {
+          "source_node": "1010.15",
+          "destination_node": "1010.24",
+          "signal_label": "DM-CIP-START"
+        },
+        {
+          "source_node": "1010.16",
+          "destination_node": "1010.17",
+          "signal_label": "1010.16-OUT"
+        },
+        {
+          "source_node": "1010.17",
+          "destination_node": "1010.18",
+          "signal_label": "1010.17-OUT"
+        },
+        {
+          "source_node": "1010.17",
+          "destination_node": "1010.25",
+          "signal_label": "1010.17-OUT"
+        },
+        {
+          "source_node": "1010.18",
+          "destination_node": "1010.19",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.19",
+          "destination_node": "1010.20",
+          "signal_label": "1010.19-OUT"
+        },
+        {
+          "source_node": "1010.20",
+          "destination_node": "1010.21",
+          "signal_label": "DM-SOL01-D"
+        },
+        {
+          "source_node": "1010.20",
+          "destination_node": "1010.44",
+          "signal_label": "DM-SOL01-D"
+        },
+        {
+          "source_node": "1010.21",
+          "destination_node": "SOL01",
+          "signal_label": "DM-SOL01-D"
+        },
+        {
+          "source_node": "1010.21",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1010.22",
+          "destination_node": "CIP-START",
+          "signal_label": "DM-CIP-START"
+        },
+        {
+          "source_node": "1010.22",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1010.23",
+          "destination_node": "1010.32",
+          "signal_label": "1010.23-OUT"
+        },
+        {
+          "source_node": "1010.24",
+          "destination_node": "1010.40",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.24",
+          "destination_node": "1010.43",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.24",
+          "destination_node": "1010.48",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.24",
+          "destination_node": "1010.52",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.24",
+          "destination_node": "1010.56",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.25",
+          "destination_node": "1010.35",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.26",
+          "destination_node": "1010.27",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "1010.26",
+          "destination_node": "1010.29",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "1010.26",
+          "destination_node": "1010.30",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "1010.27",
+          "destination_node": "1010.28",
+          "signal_label": "DM-CIP-STEP11"
+        },
+        {
+          "source_node": "1010.28",
+          "destination_node": "CIP-STEP11",
+          "signal_label": "DM-CIP-STEP11"
+        },
+        {
+          "source_node": "1010.28",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1010.29",
+          "destination_node": "CIP-STEP1",
+          "signal_label": "DM-CIP-STEP1"
+        },
+        {
+          "source_node": "1010.29",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1010.30",
+          "destination_node": "1010.40",
+          "signal_label": "1010.30-OUT"
+        },
+        {
+          "source_node": "1010.30",
+          "destination_node": "1010.43",
+          "signal_label": "1010.30-OUT"
+        },
+        {
+          "source_node": "1010.31",
+          "destination_node": "1010.32",
+          "signal_label": "1010.31-OUT"
+        },
+        {
+          "source_node": "1010.32",
+          "destination_node": "1010.34",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.33",
+          "destination_node": "1010.34",
+          "signal_label": "1010.33-OUT"
+        },
+        {
+          "source_node": "1010.34",
+          "destination_node": "1010.35",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.35",
+          "destination_node": "1010.36",
+          "signal_label": "1010.35-OUT"
+        },
+        {
+          "source_node": "1010.36",
+          "destination_node": "1010.37",
+          "signal_label": "DM-SOL03-D"
+        },
+        {
+          "source_node": "1010.36",
+          "destination_node": "1010.41",
+          "signal_label": "DM-SOL03-D"
+        },
+        {
+          "source_node": "1010.37",
+          "destination_node": "SOL03",
+          "signal_label": "DM-SOL03-D"
+        },
+        {
+          "source_node": "1010.37",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1010.38",
+          "destination_node": "1010.40",
+          "signal_label": "1010.38-OUT"
+        },
+        {
+          "source_node": "1010.38",
+          "destination_node": "1010.43",
+          "signal_label": "1010.38-OUT"
+        },
+        {
+          "source_node": "1010.39",
+          "destination_node": "1010.40",
+          "signal_label": "1010.39-OUT"
+        },
+        {
+          "source_node": "1010.40",
+          "destination_node": "1010.41",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.41",
+          "destination_node": "1010.46",
+          "signal_label": "1010.41-OUT"
+        },
+        {
+          "source_node": "1010.42",
+          "destination_node": "1010.43",
+          "signal_label": "1010.42-OUT"
+        },
+        {
+          "source_node": "1010.43",
+          "destination_node": "1010.44",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.44",
+          "destination_node": "1010.45",
+          "signal_label": "1010.44-OUT"
+        },
+        {
+          "source_node": "1010.45",
+          "destination_node": "1010.46",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.46",
+          "destination_node": "1010.47",
+          "signal_label": "1010.46-OUT"
+        },
+        {
+          "source_node": "1010.47",
+          "destination_node": "1010.48",
+          "signal_label": "1010.47-OUT"
+        },
+        {
+          "source_node": "1010.47",
+          "destination_node": "1010.51",
+          "signal_label": "1010.47-OUT"
+        },
+        {
+          "source_node": "1010.47",
+          "destination_node": "1010.55",
+          "signal_label": "1010.47-OUT"
+        },
+        {
+          "source_node": "1010.48",
+          "destination_node": "1010.49",
+          "signal_label": "DM-CIP-1ST"
+        },
+        {
+          "source_node": "1010.48",
+          "destination_node": "1010.31",
+          "signal_label": "DM-CIP-1ST"
+        },
+        {
+          "source_node": "1010.48",
+          "destination_node": "1010.26",
+          "signal_label": "DM-CIP-1ST"
+        },
+        {
+          "source_node": "1010.48",
+          "destination_node": "1010.39",
+          "signal_label": "DM-CIP-1ST"
+        },
+        {
+          "source_node": "1010.48",
+          "destination_node": "1010.42",
+          "signal_label": "DM-CIP-1ST"
+        },
+        {
+          "source_node": "1010.48",
+          "destination_node": "1010.50",
+          "signal_label": "DM-CIP-1ST"
+        },
+        {
+          "source_node": "1010.49",
+          "destination_node": "CIP-1ST",
+          "signal_label": "DM-CIP-1ST"
+        },
+        {
+          "source_node": "1010.49",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1010.50",
+          "destination_node": "1010.51",
+          "signal_label": "1010.50-OUT"
+        },
+        {
+          "source_node": "1010.51",
+          "destination_node": "1010.52",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.52",
+          "destination_node": "1010.53",
+          "signal_label": "DM-CIP-2ND"
+        },
+        {
+          "source_node": "1010.52",
+          "destination_node": "1010.54",
+          "signal_label": "DM-CIP-2ND"
+        },
+        {
+          "source_node": "1010.52",
+          "destination_node": "1010.38",
+          "signal_label": "DM-CIP-2ND"
+        },
+        {
+          "source_node": "1010.52",
+          "destination_node": "1010.33",
+          "signal_label": "DM-CIP-2ND"
+        },
+        {
+          "source_node": "1010.53",
+          "destination_node": "CIP-2ND",
+          "signal_label": "DM-CIP-2ND"
+        },
+        {
+          "source_node": "1010.53",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1010.54",
+          "destination_node": "1010.55",
+          "signal_label": "1010.54-OUT"
+        },
+        {
+          "source_node": "1010.55",
+          "destination_node": "1010.56",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1010.56",
+          "destination_node": "1010.13",
+          "signal_label": "1010.56-OUT"
+        },
+        {
+          "source_node": "LSL01",
+          "destination_node": "1010.1",
+          "signal_label": "DM-LSL01"
+        },
+        {
+          "source_node": "LSH01",
+          "destination_node": "1010.6",
+          "signal_label": "DM-LSH01"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1010.5",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1010.12",
+          "signal_label": "CP"
+        }
+      ]
+    },
+    {
+      "file": "dcs_1011h.json",
+      "graph_type": "digital_signal_flow",
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/graph/boiler/dcs_1011h.json",
+      "source_sha256": "ca56538e33fe46be3582a98ef4ddf6267ccb6adc7a84a63c081278cc00800999",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "1011.1"
+        },
+        {
+          "id": "1011.2"
+        },
+        {
+          "id": "1011.3"
+        },
+        {
+          "id": "1011.4"
+        },
+        {
+          "id": "1011.5"
+        },
+        {
+          "id": "1011.6"
+        },
+        {
+          "id": "1011.7"
+        },
+        {
+          "id": "1011.8"
+        },
+        {
+          "id": "1011.9"
+        },
+        {
+          "id": "1011.10"
+        },
+        {
+          "id": "1011.11"
+        },
+        {
+          "id": "1011.12"
+        },
+        {
+          "id": "1011.13"
+        },
+        {
+          "id": "1011.14"
+        },
+        {
+          "id": "1011.15"
+        },
+        {
+          "id": "1011.16"
+        },
+        {
+          "id": "1011.17"
+        },
+        {
+          "id": "1011.18"
+        },
+        {
+          "id": "1011.19"
+        },
+        {
+          "id": "1011.20"
+        },
+        {
+          "id": "1011.21"
+        },
+        {
+          "id": "1011.22"
+        },
+        {
+          "id": "1011.23"
+        },
+        {
+          "id": "1011.24"
+        },
+        {
+          "id": "1011.25"
+        },
+        {
+          "id": "1011.26"
+        },
+        {
+          "id": "1011.27"
+        },
+        {
+          "id": "1011.28"
+        },
+        {
+          "id": "1011.29"
+        },
+        {
+          "id": "1011.30"
+        },
+        {
+          "id": "1011.31"
+        },
+        {
+          "id": "1011.32"
+        },
+        {
+          "id": "1011.33"
+        },
+        {
+          "id": "1011.34"
+        },
+        {
+          "id": "1011.35"
+        },
+        {
+          "id": "1011.36"
+        },
+        {
+          "id": "1011.37"
+        },
+        {
+          "id": "1011.38"
+        },
+        {
+          "id": "1011.39"
+        },
+        {
+          "id": "1011.40"
+        },
+        {
+          "id": "1011.41"
+        },
+        {
+          "id": "1011.42"
+        },
+        {
+          "id": "1011.43"
+        },
+        {
+          "id": "1011.44"
+        },
+        {
+          "id": "1011.45"
+        },
+        {
+          "id": "1011.46"
+        },
+        {
+          "id": "1011.47"
+        },
+        {
+          "id": "1011.48"
+        },
+        {
+          "id": "1011.49"
+        },
+        {
+          "id": "1011.50"
+        },
+        {
+          "id": "1011.51"
+        },
+        {
+          "id": "1011.52"
+        },
+        {
+          "id": "1011.53"
+        },
+        {
+          "id": "1011.54"
+        },
+        {
+          "id": "1011.55"
+        },
+        {
+          "id": "1011.56"
+        },
+        {
+          "id": "LSL02"
+        },
+        {
+          "id": "LSH02"
+        },
+        {
+          "id": "CIPH-START"
+        },
+        {
+          "id": "SOL02"
+        },
+        {
+          "id": "CIPH-STEP1"
+        },
+        {
+          "id": "CIPH-STEP11"
+        },
+        {
+          "id": "SOL04"
+        },
+        {
+          "id": "CIPH-1ST"
+        },
+        {
+          "id": "CIPH-2ND"
+        },
+        {
+          "id": "HMI"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "1011.1",
+          "destination_node": "1011.2",
+          "signal_label": "DM-LSL02"
+        },
+        {
+          "source_node": "1011.1",
+          "destination_node": "1011.2",
+          "signal_label": "DM-LSL02"
+        },
+        {
+          "source_node": "1011.1",
+          "destination_node": "1011.3",
+          "signal_label": "DM-LSL02"
+        },
+        {
+          "source_node": "1011.2",
+          "destination_node": "1011.16",
+          "signal_label": "1011.2-OUT"
+        },
+        {
+          "source_node": "1011.3",
+          "destination_node": "1011.4",
+          "signal_label": "1011.3-OUT"
+        },
+        {
+          "source_node": "1011.4",
+          "destination_node": "1011.36",
+          "signal_label": "1011.4-OUT"
+        },
+        {
+          "source_node": "1011.5",
+          "destination_node": "1011.13",
+          "signal_label": "1011.5-OUT3"
+        },
+        {
+          "source_node": "1011.5",
+          "destination_node": "1011.15",
+          "signal_label": "1011.5-OUT4"
+        },
+        {
+          "source_node": "1011.5",
+          "destination_node": "1011.25",
+          "signal_label": "1011.5-OUT1"
+        },
+        {
+          "source_node": "1011.5",
+          "destination_node": "1011.32",
+          "signal_label": "1011.5-OUT2"
+        },
+        {
+          "source_node": "1011.6",
+          "destination_node": "1011.7",
+          "signal_label": "DM-LSH02"
+        },
+        {
+          "source_node": "1011.6",
+          "destination_node": "1011.9",
+          "signal_label": "DM-LSH02"
+        },
+        {
+          "source_node": "1011.6",
+          "destination_node": "1011.10",
+          "signal_label": "DM-LSH02"
+        },
+        {
+          "source_node": "1011.7",
+          "destination_node": "1011.8",
+          "signal_label": "1011.7-OUT"
+        },
+        {
+          "source_node": "1011.8",
+          "destination_node": "1011.14",
+          "signal_label": "1011.8-OUT"
+        },
+        {
+          "source_node": "1011.9",
+          "destination_node": "1011.20",
+          "signal_label": "1011.9-OUT"
+        },
+        {
+          "source_node": "1011.10",
+          "destination_node": "1011.11",
+          "signal_label": "1011.10-OUT"
+        },
+        {
+          "source_node": "1011.11",
+          "destination_node": "1011.45",
+          "signal_label": "1011.11-OUT"
+        },
+        {
+          "source_node": "1011.12",
+          "destination_node": "1011.14",
+          "signal_label": "1011.12-OUT1"
+        },
+        {
+          "source_node": "1011.12",
+          "destination_node": "1011.18",
+          "signal_label": "1011.12-OUT2"
+        },
+        {
+          "source_node": "1011.13",
+          "destination_node": "1011.14",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.13",
+          "destination_node": "1011.15",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.13",
+          "destination_node": "1011.25",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.14",
+          "destination_node": "1011.19",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.15",
+          "destination_node": "1011.22",
+          "signal_label": "DM-CIPH-START"
+        },
+        {
+          "source_node": "1011.15",
+          "destination_node": "1011.23",
+          "signal_label": "DM-CIPH-START"
+        },
+        {
+          "source_node": "1011.15",
+          "destination_node": "1011.16",
+          "signal_label": "DM-CIPH-START"
+        },
+        {
+          "source_node": "1011.15",
+          "destination_node": "1011.46",
+          "signal_label": "DM-CIPH-START"
+        },
+        {
+          "source_node": "1011.15",
+          "destination_node": "1011.24",
+          "signal_label": "DM-CIPH-START"
+        },
+        {
+          "source_node": "1011.16",
+          "destination_node": "1011.17",
+          "signal_label": "1011.16-OUT"
+        },
+        {
+          "source_node": "1011.17",
+          "destination_node": "1011.18",
+          "signal_label": "1011.17-OUT"
+        },
+        {
+          "source_node": "1011.17",
+          "destination_node": "1011.25",
+          "signal_label": "1011.17-OUT"
+        },
+        {
+          "source_node": "1011.18",
+          "destination_node": "1011.19",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.19",
+          "destination_node": "1011.20",
+          "signal_label": "1011.19-OUT"
+        },
+        {
+          "source_node": "1011.20",
+          "destination_node": "1011.21",
+          "signal_label": "DM-SOL02-D"
+        },
+        {
+          "source_node": "1011.20",
+          "destination_node": "1011.44",
+          "signal_label": "DM-SOL02-D"
+        },
+        {
+          "source_node": "1011.21",
+          "destination_node": "SOL02",
+          "signal_label": "DM-SOL02-D"
+        },
+        {
+          "source_node": "1011.21",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1011.22",
+          "destination_node": "CIPH-START",
+          "signal_label": "DM-CIPH-START"
+        },
+        {
+          "source_node": "1011.22",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1011.23",
+          "destination_node": "1011.32",
+          "signal_label": "1011.23-OUT"
+        },
+        {
+          "source_node": "1011.24",
+          "destination_node": "1011.40",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.24",
+          "destination_node": "1011.43",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.24",
+          "destination_node": "1011.48",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.24",
+          "destination_node": "1011.52",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.24",
+          "destination_node": "1011.56",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.25",
+          "destination_node": "1011.35",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.26",
+          "destination_node": "1011.27",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "1011.26",
+          "destination_node": "1011.29",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "1011.26",
+          "destination_node": "1011.30",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "1011.27",
+          "destination_node": "1011.28",
+          "signal_label": "DM-CIPH-STEP11"
+        },
+        {
+          "source_node": "1011.28",
+          "destination_node": "CIPH-STEP11",
+          "signal_label": "DM-CIPH-STEP11"
+        },
+        {
+          "source_node": "1011.28",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1011.29",
+          "destination_node": "CIPH-STEP1",
+          "signal_label": "DM-CIPH-STEP1"
+        },
+        {
+          "source_node": "1011.29",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1011.30",
+          "destination_node": "1011.40",
+          "signal_label": "1011.30-OUT"
+        },
+        {
+          "source_node": "1011.30",
+          "destination_node": "1011.43",
+          "signal_label": "1011.30-OUT"
+        },
+        {
+          "source_node": "1011.31",
+          "destination_node": "1011.32",
+          "signal_label": "1011.31-OUT"
+        },
+        {
+          "source_node": "1011.32",
+          "destination_node": "1011.34",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.33",
+          "destination_node": "1011.34",
+          "signal_label": "1011.33-OUT"
+        },
+        {
+          "source_node": "1011.34",
+          "destination_node": "1011.35",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.35",
+          "destination_node": "1011.36",
+          "signal_label": "1011.35-OUT"
+        },
+        {
+          "source_node": "1011.36",
+          "destination_node": "1011.37",
+          "signal_label": "DM-SOL04-D"
+        },
+        {
+          "source_node": "1011.36",
+          "destination_node": "1011.41",
+          "signal_label": "DM-SOL04-D"
+        },
+        {
+          "source_node": "1011.37",
+          "destination_node": "SOL04",
+          "signal_label": "DM-SOL04-D"
+        },
+        {
+          "source_node": "1011.37",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1011.38",
+          "destination_node": "1011.40",
+          "signal_label": "1011.38-OUT"
+        },
+        {
+          "source_node": "1011.38",
+          "destination_node": "1011.43",
+          "signal_label": "1011.38-OUT"
+        },
+        {
+          "source_node": "1011.39",
+          "destination_node": "1011.40",
+          "signal_label": "1011.39-OUT"
+        },
+        {
+          "source_node": "1011.40",
+          "destination_node": "1011.41",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.41",
+          "destination_node": "1011.46",
+          "signal_label": "1011.41-OUT"
+        },
+        {
+          "source_node": "1011.42",
+          "destination_node": "1011.43",
+          "signal_label": "1011.42-OUT"
+        },
+        {
+          "source_node": "1011.43",
+          "destination_node": "1011.44",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.44",
+          "destination_node": "1011.45",
+          "signal_label": "1011.44-OUT"
+        },
+        {
+          "source_node": "1011.45",
+          "destination_node": "1011.46",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.46",
+          "destination_node": "1011.47",
+          "signal_label": "1011.46-OUT"
+        },
+        {
+          "source_node": "1011.47",
+          "destination_node": "1011.48",
+          "signal_label": "1011.47-OUT"
+        },
+        {
+          "source_node": "1011.47",
+          "destination_node": "1011.51",
+          "signal_label": "1011.47-OUT"
+        },
+        {
+          "source_node": "1011.47",
+          "destination_node": "1011.55",
+          "signal_label": "1011.47-OUT"
+        },
+        {
+          "source_node": "1011.48",
+          "destination_node": "1011.49",
+          "signal_label": "DM-CIPH-1ST"
+        },
+        {
+          "source_node": "1011.48",
+          "destination_node": "1011.31",
+          "signal_label": "DM-CIPH-1ST"
+        },
+        {
+          "source_node": "1011.48",
+          "destination_node": "1011.26",
+          "signal_label": "DM-CIPH-1ST"
+        },
+        {
+          "source_node": "1011.48",
+          "destination_node": "1011.39",
+          "signal_label": "DM-CIPH-1ST"
+        },
+        {
+          "source_node": "1011.48",
+          "destination_node": "1011.42",
+          "signal_label": "DM-CIPH-1ST"
+        },
+        {
+          "source_node": "1011.48",
+          "destination_node": "1011.50",
+          "signal_label": "DM-CIPH-1ST"
+        },
+        {
+          "source_node": "1011.49",
+          "destination_node": "CIPH-1ST",
+          "signal_label": "DM-CIPH-1ST"
+        },
+        {
+          "source_node": "1011.49",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1011.50",
+          "destination_node": "1011.51",
+          "signal_label": "1011.50-OUT"
+        },
+        {
+          "source_node": "1011.51",
+          "destination_node": "1011.52",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.52",
+          "destination_node": "1011.53",
+          "signal_label": "DM-CIPH-2ND"
+        },
+        {
+          "source_node": "1011.52",
+          "destination_node": "1011.54",
+          "signal_label": "DM-CIPH-2ND"
+        },
+        {
+          "source_node": "1011.52",
+          "destination_node": "1011.38",
+          "signal_label": "DM-CIPH-2ND"
+        },
+        {
+          "source_node": "1011.52",
+          "destination_node": "1011.33",
+          "signal_label": "DM-CIPH-2ND"
+        },
+        {
+          "source_node": "1011.53",
+          "destination_node": "CIPH-2ND",
+          "signal_label": "DM-CIPH-2ND"
+        },
+        {
+          "source_node": "1011.53",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1011.54",
+          "destination_node": "1011.55",
+          "signal_label": "1011.54-OUT"
+        },
+        {
+          "source_node": "1011.55",
+          "destination_node": "1011.56",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1011.56",
+          "destination_node": "1011.13",
+          "signal_label": "1011.56-OUT"
+        },
+        {
+          "source_node": "LSL02",
+          "destination_node": "1011.1",
+          "signal_label": "DM-LSL02"
+        },
+        {
+          "source_node": "LSH02",
+          "destination_node": "1011.6",
+          "signal_label": "DM-LSH02"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1011.5",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1011.12",
+          "signal_label": "CP"
+        }
+      ]
+    },
+    {
+      "file": "dcs_1020h.json",
+      "graph_type": "digital_signal_flow",
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/graph/boiler/dcs_1020h.json",
+      "source_sha256": "fb46f76b5d6e75c5348156523fbf40e0fbd9259e08c9598fa7d422a3d6ac6b70",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "1020.1"
+        },
+        {
+          "id": "1020.2"
+        },
+        {
+          "id": "1020.3"
+        },
+        {
+          "id": "1020.4"
+        },
+        {
+          "id": "1020.5"
+        },
+        {
+          "id": "1020.6"
+        },
+        {
+          "id": "1020.7"
+        },
+        {
+          "id": "1020.8"
+        },
+        {
+          "id": "1020.9"
+        },
+        {
+          "id": "1020.10"
+        },
+        {
+          "id": "1020.11"
+        },
+        {
+          "id": "1020.12"
+        },
+        {
+          "id": "1020.13"
+        },
+        {
+          "id": "1020.14"
+        },
+        {
+          "id": "1020.15"
+        },
+        {
+          "id": "1020.16"
+        },
+        {
+          "id": "1020.17"
+        },
+        {
+          "id": "1020.18"
+        },
+        {
+          "id": "1020.19"
+        },
+        {
+          "id": "1020.20"
+        },
+        {
+          "id": "1020.21"
+        },
+        {
+          "id": "1020.22"
+        },
+        {
+          "id": "1020.23"
+        },
+        {
+          "id": "1020.24"
+        },
+        {
+          "id": "LSH04"
+        },
+        {
+          "id": "TWIT03"
+        },
+        {
+          "id": "PP04"
+        },
+        {
+          "id": "HMI"
+        },
+        {
+          "id": "EWS"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "1020.1",
+          "destination_node": "1020.2",
+          "signal_label": "DM-LSH-04"
+        },
+        {
+          "source_node": "1020.2",
+          "destination_node": "1020.3",
+          "signal_label": "1020.2-OUT"
+        },
+        {
+          "source_node": "1020.2",
+          "destination_node": "1020.16",
+          "signal_label": "1020.2-OUT"
+        },
+        {
+          "source_node": "1020.3",
+          "destination_node": "1020.19",
+          "signal_label": "1020.3-OUT"
+        },
+        {
+          "source_node": "1020.4",
+          "destination_node": "1020.16",
+          "signal_label": "1020.4-OUT"
+        },
+        {
+          "source_node": "1020.5",
+          "destination_node": "1020.19",
+          "signal_label": "1020.5-OUT1"
+        },
+        {
+          "source_node": "1020.5",
+          "destination_node": "1020.22",
+          "signal_label": "1020.5-OUT2"
+        },
+        {
+          "source_node": "1020.6",
+          "destination_node": "1020.13",
+          "signal_label": "DM-TWIT-03"
+        },
+        {
+          "source_node": "1020.7",
+          "destination_node": "1020.8",
+          "signal_label": "DM-ST-SP"
+        },
+        {
+          "source_node": "1020.7",
+          "destination_node": "1020.9",
+          "signal_label": "DM-ST-SP"
+        },
+        {
+          "source_node": "1020.7",
+          "destination_node": "1020.10",
+          "signal_label": "DM-ST-SP"
+        },
+        {
+          "source_node": "1020.8",
+          "destination_node": "1020.14",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1020.9",
+          "destination_node": "1020.22",
+          "signal_label": "1020.9-OUT"
+        },
+        {
+          "source_node": "1020.10",
+          "destination_node": "1020.11",
+          "signal_label": "1020.10-OUT"
+        },
+        {
+          "source_node": "1020.11",
+          "destination_node": "1020.19",
+          "signal_label": "1020.11-OUT"
+        },
+        {
+          "source_node": "1020.12",
+          "destination_node": "1020.13",
+          "signal_label": "PP04-SP-OUT"
+        },
+        {
+          "source_node": "1020.13",
+          "destination_node": "1020.14",
+          "signal_label": "1020.13-OUT"
+        },
+        {
+          "source_node": "1020.14",
+          "destination_node": "1020.15",
+          "signal_label": "1020.14-OUT"
+        },
+        {
+          "source_node": "1020.15",
+          "destination_node": "1020.16",
+          "signal_label": "1020.15-OUT"
+        },
+        {
+          "source_node": "1020.16",
+          "destination_node": "1020.17",
+          "signal_label": "DM-PP04-AO"
+        },
+        {
+          "source_node": "1020.16",
+          "destination_node": "1020.18",
+          "signal_label": "DM-PP04-AO"
+        },
+        {
+          "source_node": "1020.17",
+          "destination_node": "PP04",
+          "signal_label": "DM-PP04-AO"
+        },
+        {
+          "source_node": "1020.17",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "1020.18",
+          "destination_node": "1020.19",
+          "signal_label": "1020.18-OUT"
+        },
+        {
+          "source_node": "1020.19",
+          "destination_node": "1020.23",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1020.20",
+          "destination_node": "1020.21",
+          "signal_label": "1020.20-OUT"
+        },
+        {
+          "source_node": "1020.21",
+          "destination_node": "1020.22",
+          "signal_label": "1020.21-OUT"
+        },
+        {
+          "source_node": "1020.22",
+          "destination_node": "1020.23",
+          "signal_label": " "
+        },
+        {
+          "source_node": "1020.23",
+          "destination_node": "1020.24",
+          "signal_label": "DM-PP04-D"
+        },
+        {
+          "source_node": "1020.24",
+          "destination_node": "PP04",
+          "signal_label": "DM-PP04-D"
+        },
+        {
+          "source_node": "1020.24",
+          "destination_node": "HMI",
+          "signal_label": "PV"
+        },
+        {
+          "source_node": "LSH04",
+          "destination_node": "1020.1",
+          "signal_label": "DM-LSH-04"
+        },
+        {
+          "source_node": "TWIT03",
+          "destination_node": "1020.6",
+          "signal_label": "DM-TWIT-03"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1020.5",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1020.7",
+          "signal_label": "DM-ST-SP"
+        },
+        {
+          "source_node": "HMI",
+          "destination_node": "1020.12",
+          "signal_label": "SP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1020.13",
+          "signal_label": "CP"
+        },
+        {
+          "source_node": "EWS",
+          "destination_node": "1020.15",
+          "signal_label": "CP"
+        }
+      ]
+    }
+  ]
+}
