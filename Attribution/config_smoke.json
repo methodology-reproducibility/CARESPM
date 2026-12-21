@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "seed": 20261018,
+  "families": [
+    "structural",
+    "stock_like"
+  ],
+  "replicates": 1,
+  "p": 20,
+  "n_groups": 4,
+  "train_points": 100,
+  "calibration_points": 80,
+  "monitor_points": 140,
+  "burn_in": 100,
+  "past_len": 12,
+  "horizon": 2,
+  "anomaly_types": [
+    "mean_shift",
+    "volatility",
+    "trend",
+    "jump_bursts"
+  ],
+  "group_sizes": [
+    3
+  ],
+  "layouts": [
+    "clustered"
+  ],
+  "strengths": [
+    1.0
+  ],
+  "duration": 24,
+  "onset_min": 50,
+  "onset_max": 65,
+  "jump_probability": 0.1,
+  "train_contamination": 0.0,
+  "contamination_strength": 4.0,
+  "attribution_budgets": [
+    3,
+    5
+  ],
+  "attribution_stride": 1,
+  "randomized_sanity": true,
+  "include_null": true,
+  "save_raw": true,
+  "network": {
+    "d_model": 8,
+    "num_heads": 2,
+    "ff_dim": 16,
+    "lstm_units": 4,
+    "dropout": 0.0,
+    "learning_rate": 0.001,
+    "forecast_weight": 1.0,
+    "reconstruction_weight": 0.5,
+    "latent_l2": 0.0
+  },
+  "fit": {
+    "epochs": 1,
+    "purify_epochs": 1,
+    "batch_size": 16,
+    "inference_batch_size": 16,
+    "purify": true,
+    "purify_q": 0.97,
+    "purify_max_remove": 0.3,
+    "checkpoint_every_epochs": 1
+  },
+  "scoring": {
+    "n_neighbors": 5,
+    "dyn_lag": 3,
+    "smooth_span": 5,
+    "calibration_score_warmup": 5,
+    "ridge": 1e-05,
+    "iqr_floor": 1e-06,
+    "attribution_epsilon": 1e-08,
+    "weights": {
+      "err": 0.6,
+      "recon": 1.2,
+      "knn": 0.2,
+      "dyn": 0.2,
+      "regime": 0.7,
+      "vol": 0.6
+    }
+  },
+  "decision": {
+    "rules": [
+      "rank",
+      "threshold"
+    ],
+    "alpha": 0.05,
+    "quantile_buffer": 0.005,
+    "quantile_cap": 0.999,
+    "window": 25,
+    "min_history": 10,
+    "persistence": 1,
+    "rank_fraction": 0.052
+  },
+  "runtime": {
+    "max_attempts": 3,
+    "stop_after_errors": 10,
+    "export_every_cases": 1,
+    "min_free_gb": 0.1,
+    "tf_threads": 4,
+    "deterministic_ops": true,
+    "keep_checkpoint_generations": 2
+  },
+  "empirical": {
+    "returns_csv": "returns.csv",
+    "groups_csv": "groups.csv",
+    "date_column": "Date"
+  }
+}

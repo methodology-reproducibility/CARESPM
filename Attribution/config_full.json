@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "seed": 20261018,
+  "families": [
+    "structural",
+    "stock_like"
+  ],
+  "replicates": 100,
+  "p": 100,
+  "n_groups": 5,
+  "train_points": 1000,
+  "calibration_points": 400,
+  "monitor_points": 500,
+  "burn_in": 500,
+  "past_len": 36,
+  "horizon": 1,
+  "anomaly_types": [
+    "mean_shift",
+    "volatility",
+    "trend",
+    "jump_bursts"
+  ],
+  "group_sizes": [
+    5,
+    10,
+    20
+  ],
+  "layouts": [
+    "clustered",
+    "dispersed"
+  ],
+  "strengths": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "duration": 72,
+  "onset_min": 150,
+  "onset_max": 220,
+  "jump_probability": 0.1,
+  "train_contamination": 0.0,
+  "contamination_strength": 4.0,
+  "attribution_budgets": [
+    5,
+    10
+  ],
+  "attribution_stride": 1,
+  "randomized_sanity": true,
+  "include_null": true,
+  "save_raw": true,
+  "network": {
+    "d_model": 64,
+    "num_heads": 4,
+    "ff_dim": 128,
+    "lstm_units": 16,
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "forecast_weight": 1.0,
+    "reconstruction_weight": 0.5,
+    "latent_l2": 0.0
+  },
+  "fit": {
+    "epochs": 50,
+    "purify_epochs": 10,
+    "batch_size": 64,
+    "inference_batch_size": 64,
+    "purify": true,
+    "purify_q": 0.97,
+    "purify_max_remove": 0.3,
+    "checkpoint_every_epochs": 1
+  },
+  "scoring": {
+    "n_neighbors": 20,
+    "dyn_lag": 5,
+    "smooth_span": 5,
+    "calibration_score_warmup": 25,
+    "ridge": 1e-05,
+    "iqr_floor": 1e-06,
+    "attribution_epsilon": 1e-08,
+    "weights": {
+      "err": 0.6,
+      "recon": 1.2,
+      "knn": 0.2,
+      "dyn": 0.2,
+      "regime": 0.7,
+      "vol": 0.6
+    }
+  },
+  "decision": {
+    "rules": [
+      "rank",
+      "threshold"
+    ],
+    "alpha": 0.05,
+    "quantile_buffer": 0.005,
+    "quantile_cap": 0.999,
+    "window": 200,
+    "min_history": 25,
+    "persistence": 1,
+    "rank_fraction": 0.052
+  },
+  "runtime": {
+    "max_attempts": 3,
+    "stop_after_errors": 10,
+    "export_every_cases": 100,
+    "min_free_gb": 1.0,
+    "tf_threads": 4,
+    "deterministic_ops": false,
+    "keep_checkpoint_generations": 2
+  },
+  "empirical": {
+    "returns_csv": "returns.csv",
+    "groups_csv": "groups.csv",
+    "date_column": "Date"
+  }
+}

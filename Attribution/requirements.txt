@@ -1,0 +1,7 @@
+# TensorFlow execution targets the TensorFlow 2.x / Keras API used by the supplied model.
+# Use an isolated environment; run the smoke study before the full study.
+numpy>=1.26,<3
+pandas>=2.1,<3
+scipy>=1.11,<2
+scikit-learn>=1.3,<2
+tensorflow>=2.16,<2.22
