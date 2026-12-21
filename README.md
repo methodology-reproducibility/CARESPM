@@ -74,15 +74,6 @@ python hai_context/hai_context_study.py demo --out-dir runs/context-demo
 
 The second command uses synthetic signals and local templates. The release-specific boiler descriptions and source notes are in `hai_context/context/`. Use `python hai_context/export_hai_evidence.py --help` and `python hai_context/hai_context_study.py --help` for evidence collection, preparation, reporting and evaluation. The reporting study keeps its own detector and helper modules in `hai_context/vendor/`.
 
-## Financial illustration
-
-~~~bash
-cd financial
-python figure4.py
-~~~
-
-This script downloads market data using yfinance, fits both models and writes `covid_2026.png` in the current directory. It uses the historical `ReGENTAD_C.py` implementation and gradient-weighted variable contributions at the first flagged window in each specified period. The script uses a moving end date capped at 31 December 2026. Set TEST_END to the desired data cutoff before running. Revised prices, ticker availability, random training and the cutoff can change the figure. No historical price snapshot is bundled.
-
 ## Optional external services
 
 TimeGPT requires the optional `nixtla` package and NIXTLA_API_KEY. Model-based interpretation may use `openai` or `groq` with the corresponding environment variable OPENAI_API_KEY or GROQ_API_KEY. Keep credentials outside the repository. External calls can transmit data or evidence and incur charges. Review inputs before enabling them.
